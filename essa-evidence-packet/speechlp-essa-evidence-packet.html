@@ -508,7 +508,7 @@
 <!-- ============ INITIAL EVIDENCE ============ -->
 <section class="page">
   <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Initial Evidence</span></div>
-  <div class="inner evid">
+  <div class="inner evid" style="top:1.1in">
     <h2 style="margin-top:0">Initial Evidence: A Descriptive Retrospective Study</h2>
     <p>SpeechLP published a retrospective observational study of routine practice records from January 22 through October 7,
     2026 (Silver et al., 2026). All authors are affiliated with SpeechLP. Shail Silver, Cofounder and Chairman, performed the initial analysis, with feedback from Jabali Ndungu, Head of Engineering, and Matthew Siu, Software Engineer, who also
@@ -521,13 +521,12 @@
       <div style="flex:1">
         <h3 style="margin-top:0">What the study found</h3>
         <ul>
+          <li><b>How children practiced:</b> 17,675 scored practice cards across the two months; the typical profile practiced 15 different sounds in Month 1. Practice declined in Month 2 (mean sessions per profile 6.73 to 3.44; practice days 4.70 to 2.71).</li>
           <li>Across 660 matched profile-and-sound pairs (11,902 practice cards), mean accepted-card accuracy rose from
           <b>69.4% to 74.9%</b>, a change of <b>+5.5 percentage points (95% CI 0.4 to 10.4)</b>.</li>
           <li>54 of 101 profiles (53.5%) had higher second-month averages, 34 (33.7%) lower, and 13 (12.9%) unchanged; of 660 individual sound comparisons, 278 rose, 177 fell, and 205 were unchanged.</li>
           <li>Sixteen of 21 reportable sound means were higher in Month 2, including /k/ (+14.4 pp), /z/ (+16.0 pp), and
           /t/ (+11.1 pp); five were lower, including /&#633;/ (&minus;3.3 pp).</li>
-          <li>Practice declined in Month 2: mean sessions per profile fell from 6.73 to 3.44 and mean practice days from
-          4.70 to 2.71.</li>
         </ul>
       </div>
       <div style="flex:0 0 auto;text-align:center"><svg viewBox="0 0 230 190" width="2.35in" role="img" aria-label="Mean accepted-card accuracy: Month 1 69.4%, Month 2 74.9%">
@@ -549,15 +548,11 @@
         101 profiles (each profile weighted equally). Source: Silver et al. (2026).</div>
       </div>
     </div>
-    <h3>How to interpret these results</h3>
-    <p>These findings are preliminary and descriptive, and the study&rsquo;s authors state their limits directly. Accuracy
-    reflects the app&rsquo;s automated speech recognition decisions, which have not been validated against SLP ratings, and
-    scoring changed over the study period without adjustment for app version. A card counted as accepted if any attempt
-    succeeded, so scores can reflect repeated tries and listening to the model. The cohort was selected for returning use,
-    there was no comparison group, and many children were in an age range of active sound acquisition, so the change cannot be
-    attributed to SpeechLP practice or interpreted as clinical articulation improvement. The study did not test untrained
-    words or connected speech. Under ESSA, this study does not meet the requirements for Tier 3 (promising) evidence; it is
-    reported here as part of the rationale and as the reference point for the prospective evaluation that follows.</p>
+    <div style="background:var(--panel);border-radius:10px;padding:7pt 12pt;margin:4pt 0 8pt;font-size:9.6pt;line-height:1.38">
+      <b>Plain-language key.</b> <b>Profile:</b> a child profile in a family account, not verified as a unique child. <b>Accepted card:</b> a practice word the app&rsquo;s speech recognition accepted. <b>Percentage points (pp):</b> the simple difference between two percentages; 69.4% to 74.9% is 5.5 points. <b>95% CI (confidence interval):</b> the range where the true average change likely falls; 0.4 to 10.4 means the gain could be very small or moderate. <b>Matched pair:</b> one profile practicing the same sound in both months.
+    </div>
+    <h3>What this does and doesn&rsquo;t show</h3>
+    <p>The app&rsquo;s own scoring accepted somewhat more cards in Month 2. The study can&rsquo;t say the app caused this: there was no comparison group, young children&rsquo;s speech improves on its own, the families who kept practicing may be the most motivated, scoring changed as the app was updated, and no one has yet checked the app&rsquo;s scoring against SLP ratings. Children who practiced more did not clearly improve more. Most profiles that started did not practice in Month 2 (559 of 672), and the records don&rsquo;t show why. The study did not test untrained words or everyday speech. It does not meet ESSA Tier 3; it is included as part of the rationale and as the starting point for the evaluation that follows.</p>
     <p style="font-size:9.4pt;color:var(--muted)">Full manuscript and aggregate data (CC BY 4.0):
     speechlp.com/research/articulation-practice-two-months &middot; https://doi.org/10.5281/zenodo.23932485</p>
   </div>
@@ -580,10 +575,8 @@
       several raters matters because expert listening has limits of its own (Meyer &amp; Munson, 2021; Allison et al., 2025),
       and combining expert listening with instrumental measures is recommended (Namasivayam et al., 2025).</td></tr>
       <tr><th>2. Home practice dose (existing data)</th><td>Test whether the amount, spacing, and accuracy of home practice predict
-      gains, and how closely families complete SLP-assigned practice, using de-identified data under a data use agreement.</td></tr>
-      <tr><th>Longer-term studies</th><td>Once scoring is validated: randomized comparisons of feedback type and frequency within the app, and prospective outcome studies
-      with a comparison group and independent, functional measures such as percentage of consonants correct (Shriberg et al.,
-      1997) and the Intelligibility in Context Scale (McLeod et al., 2012), plus stimulability and self-monitoring.</td></tr>
+      gains, and how closely families complete SLP-assigned practice, using de-identified data under a data use agreement, with statistical controls for prior accuracy, age, and selection, and standardized effect sizes.</td></tr>
+      <tr><th>3. School-based comparison study</th><td>Designed from the outset toward Evidence for ESSA &ldquo;Promising&rdquo; and Digital Promise Tier 3: children on school SLP caseloads, SLP therapy plus SpeechLP practice compared with therapy alone, in at least 2 schools with at least 30 students per condition (50 or more per group for Digital Promise), for at least 10 weeks. Outcomes: percentage of consonants correct from blinded SLP probes of untrained words (Shriberg et al., 1997) and the Intelligibility in Context Scale (McLeod et al., 2012). The primary analysis is pre-registered; baseline equivalence, attrition, and standardized effect sizes are reported. Later studies could compare feedback types within the app.</td></tr>
       <tr><th>Research partner</th><td>SpeechLP is actively seeking a university research partner; the studies above are proposals to be finalized with that partner.</td></tr>
     </table>
     <h3>Provisional timeline</h3>
