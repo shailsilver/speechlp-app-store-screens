@@ -84,7 +84,7 @@
   .feat p { margin: 0; }
 
   /* voices */
-  .voice { display: flex; align-items: center; gap: 14pt; margin: 10pt 0; }
+  .voice { display: flex; align-items: center; gap: 14pt; margin: 6pt 0; }
   .voice.r { flex-direction: row-reverse; }
   .avatar { flex: 0 0 0.95in; height: 0.95in; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Inter Display'; font-size: 26pt; font-weight: 800; color: #fff; }
   .bubble { flex: 1; background: var(--panel); border-radius: 28px; padding: 12pt 18pt; }
@@ -99,6 +99,9 @@
   .exec h3 { margin: 6pt 0 2pt; }
   .evid p, .evid li { font-size: 10.6pt; line-height: 1.42; }
   .dense p, .dense li, .dense td, .dense th { font-size: 11pt; line-height: 1.4; }
+  .pe p, .pe li, .pe td, .pe th { font-size:10pt !important; line-height:1.34 !important; }
+  .pe p { margin-bottom:6pt; }
+  .pe h3 { margin:10pt 0 4pt; }
   .refs2 p { font-size: 8.2pt !important; line-height: 1.24 !important; margin-bottom: 2pt !important; }
   /* logic model */
   .lm-title { text-align: center; font-size: 16pt; font-weight: 700; letter-spacing: 3px; margin: 8pt 0 12pt; }
@@ -121,6 +124,8 @@
   table.study { width: 100%; border-collapse: collapse; font-size: 10.2pt; margin: 4pt 0 10pt; }
   table.study th, table.study td { text-align: left; vertical-align: top; padding: 5pt 8pt; border-bottom: 1px solid #dcdce6; }
   table.study th { width: 1.55in; color: var(--indigo-dk); }
+  table.study.tl th { width: 1.0in; }
+  table.study.tl td, table.study.tl th { padding: 3pt 8pt; }
   /* ===== 2026-11 restyle ===== */
   :root { --navy:#12294A; --purple:#6F61A8; --coral:#E06C66; --sky:#72B4E4; --line:#dcdce6; }
   .rh { position:absolute; top:0; left:0; right:0; height:0.78in; padding:0.3in 0.85in 0; display:flex; align-items:center; gap:10pt; border-top:0.12in solid var(--navy); }
@@ -140,7 +145,7 @@
   .feat h3 { letter-spacing:0; }
   .voice .avatar { display:none; }
   .voice.r { flex-direction:row; }
-  .bubble { border-radius:10px; border-left:4px solid var(--coral); padding:9pt 14pt; position:relative; }
+  .bubble { border-radius:10px; border-left:4px solid var(--coral); padding:6pt 12pt; position:relative; font-size:10.5pt; line-height:1.35; }
   .tier-box { border:1.5px solid var(--line); border-radius:12px; overflow:hidden; }
   .tier-head { background:var(--navy); text-align:left; padding:8pt 14pt; }
   .tier-row { background:#fff; border-top:1px solid var(--line); }
@@ -238,10 +243,7 @@
       </div>
       <div style="flex:1">
         <h3 style="margin-top:6pt">Initial evidence</h3>
-        <p style="text-align:left">A descriptive retrospective study of 101 returning children found that app-scored accuracy
-        on the same sounds rose from 69.4% to 74.9% between two consecutive months (+5.5 percentage points, 95% CI 0.4 to
-        10.4). The scoring is not yet validated against SLP judgment, and there was no comparison group, so this is not
-        evidence of effectiveness. It is a starting point for further studies.</p>
+        <p style="text-align:left">A descriptive retrospective study of routine practice records describes how 101 returning child profiles practiced across their first two months and how the app scored them (see &ldquo;Initial Evidence&rdquo;). The scoring is not yet validated against SLP judgment and there was no comparison group, so the study does not show effectiveness and does not meet Tier 3. It is a reference point for further studies.</p>
         <h3>ESSA status</h3>
         <p style="text-align:left">This packet documents a research-based rationale and logic model and a completed initial
         study, with prospective evaluation planned, addressing the requirements for <b>ESSA Tier 4, &ldquo;Demonstrates a
@@ -258,7 +260,7 @@
       <div style="flex:1;background:var(--panel);padding:8pt 10pt;text-align:center"><div style="font-size:18pt;font-weight:800;color:var(--indigo)">~15</div><div style="font-size:8.5pt">screener words per age level</div></div>
       <div style="flex:1;background:var(--panel);padding:8pt 10pt;text-align:center"><div style="font-size:18pt;font-weight:800;color:var(--indigo)">1,500+</div><div style="font-size:8.5pt">target words, all 24 consonants</div></div>
       <div style="flex:1;background:var(--panel);padding:8pt 10pt;text-align:center"><div style="font-size:18pt;font-weight:800;color:var(--indigo)">2</div><div style="font-size:8.5pt">CCC-SLPs modeling every sound</div></div>
-      <div style="flex:1;background:var(--panel);padding:8pt 10pt;text-align:center"><div style="font-size:18pt;font-weight:800;color:var(--indigo)">+5.5 pp</div><div style="font-size:8.5pt">app-scored accuracy, month 1 to 2 (n = 101)</div></div>
+      <div style="flex:1;background:var(--panel);padding:8pt 10pt;text-align:center"><div style="font-size:18pt;font-weight:800;color:var(--indigo)">24</div><div style="font-size:8.5pt">English consonants, plus blends</div></div>
     </div>
   </div>
   <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">2</div></div>
@@ -323,11 +325,13 @@
       </div>
       <div class="imgs"><img src="img/path-level17.jpg" style="width:0.86in" alt="Learning path, level 17"></div>
     </div>
-    <h3 style="margin:10pt 0 4pt">What Parents Say</h3>
+    <h3 style="margin:10pt 0 2pt">Family Feedback on Ease of Use and Fit</h3>
+    <p style="font-size:9.5pt;color:var(--muted);margin-bottom:0">Families describe how children use and respond to the app. These comments speak to usability and fit, not outcomes.</p>
     <div class="voice"><div class="avatar" style="flex:0 0 0.6in;height:0.6in;font-size:17pt;background:var(--coral)">C</div>
       <div class="bubble"><div class="q" style="font-style:normal;color:var(--ink)">&ldquo;She is able to navigate the app independently, which is amazing for her age, and the activities keep her engaged and interested. She actually enjoys practicing, so it doesn&rsquo;t feel like therapy&mdash;it feels like play!&rdquo;</div><b>Carrie G.</b><br>SpeechLP parent (App Store review)</div></div>
     <div class="voice r"><div class="avatar" style="flex:0 0 0.6in;height:0.6in;font-size:17pt;background:var(--amber)">P</div>
       <div class="bubble"><div class="q" style="font-style:normal;color:var(--ink)">&ldquo;I honestly didn&rsquo;t think I&rsquo;d find a speech therapy app my daughter would actually like, but this has been a total surprise. She really enjoys practicing her sounds with it, and we&rsquo;ve already seen so much improvement.&rdquo;</div><b>Sheddy4U</b><br>SpeechLP parent (App Store review)</div></div>
+    <div class="voice"><div class="bubble"><div class="q" style="font-style:normal;color:var(--ink)">&ldquo;My daughter has been running around pretending to be a bee since she finally got the Z sound down after watching [the videos].&rdquo;</div><b>Ben</b><br>SpeechLP parent (email to SpeechLP, November 2026)</div></div>
   </div>
   <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">4</div></div>
 </section>
@@ -408,7 +412,6 @@
       <div class="cap" style="font-style:italic;color:var(--muted)">Left: a video sound lesson, in which a certified SLP models the target
       sound. Right: the &ldquo;Words in this game&rdquo; preview, with the target sound highlighted and a button to hear each word.</div>
     </div>
-    <div class="voice" style="margin-top:14pt"><div class="bubble"><div class="q" style="font-style:normal;color:var(--ink)">&ldquo;My daughter has been running around pretending to be a bee since she finally got the Z sound down after watching [the videos].&rdquo;</div><b>Ben</b><br>SpeechLP parent (email to SpeechLP, November 2026)</div></div>
   </div>
   <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">7</div></div>
 </section>
@@ -442,7 +445,7 @@
 <!-- ============ RESEARCH SUMMARY p4 (feature 4) ============ -->
 <section class="page">
   <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Research Summary</span></div>
-  <div class="inner">
+  <div class="inner" style="top:1.15in">
     <h3 style="margin-top:0">4. Motivating, Purposeful Game-Based Practice</h3>
     <p>Repetitive drill can be hard for young children to sustain. A review of empirical studies found that gamification
     generally produces positive effects on engagement and motivation, with outcomes depending on the design and context
@@ -458,7 +461,7 @@
       <img src="img/img_6582.jpg" style="width:0.56in" alt="Chicken Little">
       <div class="cap">Every game is played by saying the target words aloud; correct productions earn stars.</div>
     </div>
-    <p><b>Automated feedback on every word.</b> After the child hears the word modeled (see feature 2), automated speech recognition evaluates the child&rsquo;s production against the card&rsquo;s target sound (Silver et al., 2026). Correct productions earn stars; if a word is missed, it times out and the game moves on. Automated feedback in structured
+    <p><b>Automated feedback on every word.</b> After the child hears the word modeled (see feature 2), automated speech recognition evaluates the child&rsquo;s production against the card&rsquo;s target sound (Silver et al., 2026). A child can try a word more than once while its card is on screen; the card counts as correct if any attempt is accepted. Games differ in when they move on after a miss (Silver et al., 2026). Automated feedback in structured
     speech practice is an active research area. In a single-case experiment, listener-rated /&#633;/ accuracy in practiced
     utterances was higher immediately after 30 minutes of AI-assisted Speech Motor Chaining practice than before it
     (Benway &amp; Preston, 2024), and automated tools for analyzing children&rsquo;s speech are a growing field of study
@@ -565,11 +568,11 @@
 <!-- ============ PLANNED EVALUATION ============ -->
 <section class="page">
   <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Planned Evaluation</span></div>
-  <div class="inner dense">
+  <div class="inner dense pe" style="top:1.05in">
     <h2 style="margin-top:0">Planned Evaluation</h2>
     <p>SpeechLP is committed to building evidence beyond Tier 4 and is inviting university research partners to two starting studies. In each, SpeechLP provides practice data, the app
     platform, engineering support, and recruitment through connected SLPs; the partner leads study design, ethics approval,
-    and analysis. Scoring is validated against SLPs first; the validated platform is then used to study practice and progress. Validation results will also guide fine-tuning of the app&rsquo;s model. Following a recent update that improved recognition across consonants, further work aims to rely less on Apple&rsquo;s speech recognition and to detect phonological processes.</p>
+    and analysis. Scoring is validated against SLPs first; the validated platform is then used to study practice and progress. Validation results will also guide fine-tuning of the app&rsquo;s speech recognition.</p>
     <table class="study">
       <tr><th>1. Scoring validation (starter pilot)</th><td>Compare the app&rsquo;s scores with expert SLP ratings, acoustic measures,
       and parents&rsquo; correct/incorrect judgments during home practice, across children with a range of speech motor skill.
@@ -582,9 +585,39 @@
       <tr><th>Longer-term studies</th><td>Once scoring is validated: randomized comparisons of feedback type and frequency within the app, and prospective outcome studies
       with a comparison group and independent, functional measures such as percentage of consonants correct (Shriberg et al.,
       1997) and the Intelligibility in Context Scale (McLeod et al., 2012), plus stimulability and self-monitoring.</td></tr>
-      <tr><th>Research partner</th><td>SpeechLP is actively seeking a university research partner; finding a good fit is the first step. The studies above are proposals to be finalized with that partner.</td></tr>
+      <tr><th>Research partner</th><td>SpeechLP is actively seeking a university research partner; the studies above are proposals to be finalized with that partner.</td></tr>
     </table>
-    <h3>Why generalization must be measured directly</h3>
+    <h3>Provisional timeline</h3>
+    <table class="study tl">
+      <tr><th>Dec 2026</th><td>Analysis plan for a follow-up of existing data, fixed before results are examined: practice amount and later accuracy, controlling for starting accuracy, age, sound, elapsed time, and app version.</td></tr>
+      <tr><th>Jan&ndash;Mar 2027</th><td>Run the follow-up analysis; report all results, whatever their direction.</td></tr>
+      <tr><th>Jan&ndash;Jun 2027</th><td>Confirm an independent university partner; finalize the validation protocol and ethics approval.</td></tr>
+      <tr><th>Jul&ndash;Dec 2027</th><td>Scoring validation study against blinded ratings from several SLPs.</td></tr>
+      <tr><th>2028</th><td>Report validation results; begin a prospective comparison study with a district or clinic partner, designed to meet ESSA tiers and WWC standards.</td></tr>
+    </table>
+    <p style="font-size:9.5pt;color:var(--muted)">Dates are provisional and depend on confirming a research partner and ethics approval.</p>
+  </div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">12</div></div>
+</section>
+
+
+<!-- ============ PLANNED EVALUATION p2: TIMELINE AND MEASURES ============ -->
+<section class="page">
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Planned Evaluation</span></div>
+  <div class="inner dense pe" style="top:1.05in">
+    <h2 style="margin-top:0">Outcomes and How They Will Be Measured</h2>
+    <p>Every outcome in the logic model is hypothesized. This table pairs each with the measure and study that would test it.</p>
+    <table class="study">
+      <tr><th>Accuracy on practiced words (short-term)</th><td>In-app accuracy, interpreted only after validation against blinded SLP ratings. <i>Follow-up analysis; scoring validation study.</i></td></tr>
+      <tr><th>Practice frequency and willingness to practice (short-term)</th><td>Practice logs: sessions, practice days, and completion of SLP-assigned practice. <i>Follow-up analysis; district pilot.</i></td></tr>
+      <tr><th>Earlier identification and referral (short-term)</th><td>Screener results compared with SLP evaluation outcomes for referred children. <i>Comparison study.</i></td></tr>
+      <tr><th>Generalization to untrained words (intermediate)</th><td>SLP-rated probes of untrained words containing the target sound, before and after. <i>Comparison study.</i></td></tr>
+      <tr><th>Accuracy in connected speech; intelligibility (intermediate)</th><td>SLP-rated connected speech samples scored for percentage of consonants correct (Shriberg et al., 1997); Intelligibility in Context Scale (McLeod et al., 2012). <i>Comparison study.</i></td></tr>
+      <tr><th>Confidence; home&ndash;school&ndash;SLP collaboration; SLP time (intermediate)</th><td>Caregiver and SLP surveys; assignment and completion records in SpeechTherapist.app. <i>District pilot; comparison study.</i></td></tr>
+      <tr><th>Time to dismissal; residual errors in later grades (long-term)</th><td>District caseload records, including dismissal dates, compared with similar students. <i>Longer-term follow-up with a district partner.</i></td></tr>
+      <tr><th>Literacy risk (long-term)</th><td>Phonological awareness and decoding measures at follow-up. <i>Longer-term follow-up.</i></td></tr>
+    </table>
+    <h3 style="margin-top:12pt">Why generalization must be measured directly</h3>
     <p>Gains on practiced items do not guarantee carryover. In a three-child home-delivered articulation study, transfer
     across tested settings exceeded transfer to untrained words (Costello &amp; Bosler, 1976). Self-monitoring has been studied
     as a way to support generalization, although its relationship with conversational gains is variable (Koegel et al., 1986;
@@ -592,14 +625,13 @@
     improved untreated, simpler sounds (Maggu et al., 2021), but this does not establish transfer from every form of app
     practice. Outcome studies will therefore measure untrained words and connected speech rather than relying on in-app scores.</p>
   </div>
-  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">12</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">13</div></div>
 </section>
-
 
 <!-- ============ 10. RESEARCH SUMMARY p5 ============ -->
 <section class="page">
   <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Implementation</span></div>
-  <div class="inner">
+  <div class="inner" style="top:1.15in">
     <h3 style="margin-top:0">Implementation and Instructional Support</h3>
     <p>SpeechLP runs on iPhone and iPad and in a web browser, so children can practice at home, in the classroom, or in the therapy room.
     Children can start right away with a short practice round, the age-based screener is built into the first levels, and the guided learning path tells the child what to do next, minimizing setup for adults. The iOS app requires iOS 17 or later and a one-time download of about 600 MB; a headset microphone and a quiet space improve speech recognition.</p>
@@ -615,15 +647,13 @@
       </div>
     </div>
     <p><b>Privacy.</b> SpeechLP complies with COPPA, FERPA, HIPAA, and PIPEDA. Speech recognition runs on the device where supported. Apple&rsquo;s speech recognition, used as a backup checker, may process audio on the device or on Apple&rsquo;s servers, subject to Apple&rsquo;s terms of service. SpeechLP never receives any audio. Transcribed text is stored as depersonalized data: all direct and indirect personal identifiers are removed or masked so it can no longer be used to identify a specific individual. An optional &ldquo;Record a run&rdquo; feature saves the child&rsquo;s voice on the family&rsquo;s own device.</p>
-    <p>Together, SpeechLP and SpeechTherapist.app give SLPs visibility into home practice, so session time can focus on new skills and families can reinforce the same targets.</p>
+    <p><b>How schools use SpeechLP.</b> School SLPs use SpeechTherapist.app to assign target sounds to students on their caseload. Students practice during speech sessions, in the classroom, or at home with a caregiver, and the SLP reviews home sessions, words practiced, and correct productions for each target sound to plan the next session. A district can begin with a small pilot evaluated by an independent researcher (see &ldquo;Planned Evaluation&rdquo;).</p>
 
     <h2 style="margin-top:12pt">Conclusion</h2>
     <p>SpeechLP brings together several research-supported ingredients of speech sound intervention&mdash;age-based selection of target sounds, expert modeling, high-dose practice across many words,
-    motivating game-based practice, and family involvement&mdash;in a tool children can use between SLP sessions. An initial descriptive
-    study found higher automated accuracy scores on matched sounds in a second month of use among returning users, and the logic model and planned evaluation provide a clear rationale for its expected impact and a path to building stronger evidence
-    of effectiveness.</p>
+    motivating game-based practice, and family involvement&mdash;in a tool children can use between SLP sessions. The logic model and planned evaluation set out its expected impact and a dated path to building evidence of effectiveness.</p>
   </div>
-  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">13</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">14</div></div>
 </section>
 
 <!-- ============ 11. LOGIC MODEL p1 ============ -->
@@ -662,13 +692,14 @@
       </ul></div></div>
     </div>
   </div>
-  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">14</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">15</div></div>
 </section>
 
 <!-- ============ 12. LOGIC MODEL p2 ============ -->
 <section class="page">
   <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Logic Model</span></div>
   <div class="inner" style="top:1.0in;bottom:0.7in">
+    <p style="font-size:9.5pt;color:var(--muted);margin:0 0 6pt">Outcomes below are hypothesized and have not yet been demonstrated. Each is paired with a measure and study in &ldquo;Outcomes and How They Will Be Measured&rdquo; (Planned Evaluation).</p>
     <div class="lm-head blue">OUTPUTS</div>
     <div class="lm-body"><ul>
       <li>Each child&rsquo;s tricky sounds are identified relative to age expectations.</li>
@@ -678,7 +709,7 @@
       <li>Parents, teachers, and SLPs receive regular progress reports.</li>
       <li>SLPs have current data on each student&rsquo;s assigned practice and progress across their caseload.</li>
     </ul></div>
-    <div class="lm-head green">SHORT-TERM AND INTERMEDIATE OUTCOMES</div>
+    <div class="lm-head green">SHORT-TERM AND INTERMEDIATE OUTCOMES (HYPOTHESIZED)</div>
     <div class="lm-body">
       <p>Improved accuracy of target sounds in practiced words. Increased awareness of how
       target sounds are produced. Greater willingness to practice and increased practice frequency. Earlier identification
@@ -687,7 +718,7 @@
       conversation, generalization to untrained words, improved overall intelligibility, increased confidence when speaking,
       stronger home&ndash;school&ndash;SLP collaboration, and more efficient use of SLP session time.</p>
     </div>
-    <div class="lm-head green">LONG-TERM OUTCOMES AND IMPACTS</div>
+    <div class="lm-head green">LONG-TERM OUTCOMES AND IMPACTS (HYPOTHESIZED)</div>
     <div class="lm-body"><ul>
       <li>Age-appropriate speech sound production and intelligibility</li>
       <li>Fewer residual speech errors persisting into later grades</li>
@@ -704,7 +735,7 @@
       <li>Children with suspected speech sound disorders are also evaluated and served by a licensed SLP where available.</li>
     </ul></div>
   </div>
-  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">15</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">16</div></div>
 </section>
 
 <!-- ============ 13. REFERENCES ============ -->
@@ -735,7 +766,7 @@
     <p>Lin, Y.-S., Tseng, S.-C., &amp; Jang, J.-S. R. (2024). Leveraging phonemic transcription and Whisper toward clinically significant indices for automatic child speech assessment. In <i>Proceedings of Interspeech 2024</i>. https://doi.org/10.21437/Interspeech.2024-1887</p>
     <p>Maas, E., Robin, D. A., Austermann Hula, S. N., Freedman, S. E., Wulf, G., Ballard, K. J., &amp; Schmidt, R. A. (2008). Principles of motor learning in treatment of motor speech disorders. <i>American Journal of Speech-Language Pathology, 17</i>(3), 277&ndash;298. https://doi.org/10.1044/1058-0360(2008/025)</p>
   </div>
-  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">16</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">17</div></div>
 </section>
 
 <section class="page">
@@ -768,7 +799,7 @@
     <p>Williams, A. L. (2012). Intensity in phonological intervention: Is there a prescribed amount? <i>International Journal of Speech-Language Pathology, 14</i>(5), 456&ndash;461. https://doi.org/10.3109/17549507.2012.688866</p>
     <p style="text-indent:0;padding-left:0;margin-top:12pt;color:var(--muted)"><i>This packet was drafted with AI assistance and reviewed by the authors.</i></p>
   </div>
-  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">17</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">18</div></div>
 </section>
 
 <!-- ============ 14. BACK COVER ============ -->

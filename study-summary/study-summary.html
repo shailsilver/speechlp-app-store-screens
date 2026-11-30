@@ -15,7 +15,7 @@
   .kick { font-size:9pt; font-weight:700; text-transform:uppercase; letter-spacing:1.6px; color:var(--coral); margin-top:18pt; }
   h1 { font-size:22pt; line-height:1.12; font-weight:800; margin-top:4pt; }
   .sub { color:var(--muted); font-size:10.5pt; margin-top:5pt; }
-  .rule { width:0.6in; height:4px; background:var(--coral); border-radius:2px; margin:10pt 0 12pt; }
+  .rule { width:0.6in; height:4px; background:var(--coral); border-radius:2px; margin:8pt 0 9pt; }
   h2 { font-size:12.5pt; margin:14pt 0 5pt; color:var(--navy); }
   p { margin-bottom:6pt; }
   .q { background:var(--panel); border-left:4px solid var(--sky); border-radius:10px; padding:10pt 14pt; }
@@ -41,22 +41,22 @@
   <div class="sub">A plain-language summary of Silver et al. (2026). The full report follows this summary.</div>
   <div class="rule"></div>
 
-  <div class="q"><b>The question.</b> When children kept practicing in SpeechLP, did the app&rsquo;s accuracy scores on the same speech sounds change from their first month to their second?</div>
+  <div class="q"><b>The question.</b> How did children practice in SpeechLP across their first two months, and did the app&rsquo;s scores on the same speech sounds change?</div>
 
   <div class="stats">
-    <div class="stat"><b>+5.5</b><span>percentage points higher average accuracy in month 2 (69.4% to 74.9%)</span></div>
-    <div class="stat"><b>54 of 101</b><span>children had a higher average in month 2</span></div>
-    <div class="stat"><b>16 of 21</b><span>sounds with enough data had a higher average in month 2</span></div>
-    <div class="stat"><b>+6.3</b><span>points when we only counted sounds with at least 5 practice cards each month</span></div>
+    <div class="stat"><b>17,675</b><span>scored practice cards from 101 child profiles over two months</span></div>
+    <div class="stat"><b>15</b><span>different sounds practiced by the typical profile in month 1</span></div>
+    <div class="stat"><b>6.7</b><span>practice sessions per profile in month 1, and 3.4 in month 2</span></div>
+    <div class="stat"><b style="font-size:16pt">69% &rarr; 75%</b><span>average share of cards the app accepted on the same sounds, month 1 to month 2</span></div>
   </div>
 
   <h2>What we looked at</h2>
-  <p>We used the app&rsquo;s own practice records from January to October 2026. We followed 101 children (child profiles in family accounts) who practiced in both of their first two 30-day periods and compared each child&rsquo;s accuracy on the <b>same sounds</b> in month 1 and month 2. That gave 660 child-and-sound comparisons and 11,902 scored practice cards. A card counts as correct when the app&rsquo;s speech recognition accepts the child&rsquo;s word.</p>
+  <p>We used the app&rsquo;s practice records from January to October 2026: 101 child profiles in family accounts (not verified as unique children) that practiced in both of their first two 30-day periods. For each profile we compared the share of <b>accepted cards</b> on the <b>same sounds</b> in month 1 and month 2. A card is accepted when the app&rsquo;s speech recognition accepts the child&rsquo;s word.</p>
 
   <div class="two" style="margin-top:6pt">
     <div>
-      <h2 style="margin-top:4pt">Average accuracy on the same sounds</h2>
-      <svg viewBox="0 0 230 180" width="2.7in" role="img" aria-label="Month 1 69.4%, Month 2 74.9%">
+      <h2 style="margin-top:4pt">Accepted cards on the same sounds</h2>
+      <svg viewBox="0 0 230 180" width="2.3in" role="img" aria-label="Month 1 69.4%, Month 2 74.9%">
         <line x1="30" y1="150" x2="220" y2="150" stroke="#9a9ab0"/>
         <line x1="30" y1="22" x2="220" y2="22" stroke="#e3e3ec"/><line x1="30" y1="86" x2="220" y2="86" stroke="#e3e3ec"/>
         <text x="24" y="153" font-size="8" text-anchor="end" fill="#5b5b6e">0%</text><text x="24" y="89" font-size="8" text-anchor="end" fill="#5b5b6e">50%</text><text x="24" y="25" font-size="8" text-anchor="end" fill="#5b5b6e">100%</text>
@@ -66,10 +66,10 @@
         <text x="166" y="47" font-size="11" font-weight="700" text-anchor="middle" fill="#12294A">74.9%</text>
         <text x="86" y="164" font-size="8.5" text-anchor="middle" fill="#12294A">Month 1</text><text x="166" y="164" font-size="8.5" text-anchor="middle" fill="#12294A">Month 2</text>
       </svg>
-      <div class="cap">Each child counted equally. Likely range of the change: +0.4 to +10.4 points (95% confidence interval).</div>
+      <div class="cap">Each profile counted equally. Likely range of the change: +0.4 to +10.4 points (95% confidence interval).</div>
     </div>
     <div>
-      <h2 style="margin-top:4pt">How individual children changed</h2>
+      <h2 style="margin-top:4pt">How individual profiles changed</h2>
       <svg viewBox="0 0 260 120" width="100%" role="img" aria-label="54 higher, 13 same, 34 lower">
         <rect x="0" y="20" width="139" height="34" rx="5" fill="#6F61A8"/><rect x="141" y="20" width="33" height="34" fill="#c9c9d6"/><rect x="176" y="20" width="84" height="34" rx="5" fill="#E06C66"/>
         <text x="69" y="42" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">54</text><text x="157" y="42" font-size="11" font-weight="700" text-anchor="middle" fill="#12294A">13</text><text x="218" y="42" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">34</text>
@@ -77,12 +77,12 @@
         <text x="0" y="98" font-size="8.5" fill="#5b5b6e">Of the 455 child-and-sound comparisons that changed,</text>
         <text x="0" y="110" font-size="8.5" fill="#5b5b6e">61% went up.</text>
       </svg>
-      <div class="cap">Children&rsquo;s average across their matched sounds, month 2 compared with month 1.</div>
+      <div class="cap">Each profile&rsquo;s average across its matched sounds, month 2 compared with month 1.</div>
     </div>
   </div>
 
   <h2>What this means</h2>
-  <p>Among children who kept practicing, the app scored their speech sounds as correct more often in the second month. More children went up than down, and most sounds followed the same direction. This is an encouraging first look, and it gives us a clear starting point for stronger studies.</p>
+  <p>Children who kept practicing worked on many sounds, with feedback on every word, and the app accepted somewhat more of their words in month 2. That is a small gain, and this study can&rsquo;t say the app caused it (see page 2). It is a descriptive first look and a starting point for stronger studies.</p>
 </div>
 <div class="footer"><span>SpeechLP &middot; Study summary &middot; Silver et al. (2026), doi.org/10.5281/zenodo.23932485</span><span>Summary page 1 of 2</span></div>
 </section>
@@ -184,11 +184,11 @@
 
       <h2>Who was included</h2>
       <div class="funnel">
-        <div style="background:#12294A"><span>Children with practice records</span><b>949</b></div>
+        <div style="background:#12294A"><span>Child profiles with practice records</span><b>949</b></div>
         <div style="background:#3b4f7a;margin-left:10pt"><span>Started early enough for 60 days of data</span><b>672</b></div>
         <div style="background:#6F61A8;margin-left:20pt"><span>Practiced the same sounds in both months</span><b>101</b></div>
       </div>
-      <p style="font-size:9.5pt;margin-top:5pt">Most children who started did not practice in their second month (559 of 672). The records don&rsquo;t tell us why. Because we studied only children who kept going, the results describe them, not every child who tries the app.</p>
+      <p style="font-size:9.5pt;margin-top:5pt">Most profiles that started did not practice in their second month (559 of 672). The records don&rsquo;t tell us why. Because we studied only children who kept going, the results describe them, not every child who tries the app.</p>
     </div>
   </div>
 
