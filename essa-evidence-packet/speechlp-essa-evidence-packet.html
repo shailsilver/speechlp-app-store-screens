@@ -121,58 +121,105 @@
   table.study { width: 100%; border-collapse: collapse; font-size: 10.2pt; margin: 4pt 0 10pt; }
   table.study th, table.study td { text-align: left; vertical-align: top; padding: 5pt 8pt; border-bottom: 1px solid #dcdce6; }
   table.study th { width: 1.55in; color: var(--indigo-dk); }
+  /* ===== 2026-11 restyle ===== */
+  :root { --navy:#12294A; --purple:#6F61A8; --coral:#E06C66; --sky:#72B4E4; --line:#dcdce6; }
+  .rh { position:absolute; top:0; left:0; right:0; height:0.78in; padding:0.3in 0.85in 0; display:flex; align-items:center; gap:10pt; border-top:0.12in solid var(--navy); }
+  .rh::after { content:''; position:absolute; left:0.85in; right:0.85in; bottom:0; height:1.5px; background:var(--line); }
+  .rh img { height:0.26in; }
+  .rh-l { font-size:9pt; color:var(--muted); letter-spacing:.3px; }
+  .rh-r { margin-left:auto; font-size:8.5pt; font-weight:700; text-transform:uppercase; letter-spacing:1.4px; color:#fff; background:var(--purple); padding:3pt 9pt; border-radius:20px; }
+  .ttl { position:absolute; left:0.85in; right:0.85in; top:0.92in; }
+  .ttl h1 { font-size:24pt; font-weight:800; color:var(--navy); line-height:1.1; }
+  .ttl h1::after { content:''; display:block; width:0.6in; height:4px; background:var(--coral); margin-top:6pt; border-radius:2px; }
+  .kick { font-size:9pt; font-weight:700; text-transform:uppercase; letter-spacing:1.6px; color:var(--coral); margin-bottom:4pt; }
+  h2 { color:var(--navy); }
+  h3 { color:var(--purple); }
+  .footer { bottom:0.32in; font-size:8.5pt; border-top:1px solid var(--line); padding-top:5pt; align-items:center; }
+  .footer .pg { font-weight:700; color:var(--navy); }
+  .feat.alt { margin:4pt 0; padding:11pt 14pt; background:var(--panel); border-radius:12px; border-left:4px solid var(--sky); }
+  .feat h3 { letter-spacing:0; }
+  .voice .avatar { display:none; }
+  .voice.r { flex-direction:row; }
+  .bubble { border-radius:10px; border-left:4px solid var(--coral); padding:9pt 14pt; position:relative; }
+  .tier-box { border:1.5px solid var(--line); border-radius:12px; overflow:hidden; }
+  .tier-head { background:var(--navy); text-align:left; padding:8pt 14pt; }
+  .tier-row { background:#fff; border-top:1px solid var(--line); }
+  .tier-row.last { background:#fbfbfd; }
+  .ic.ok { background:var(--coral); }
+  .ladder { flex:0 0 2.2in; display:flex; flex-direction:column; gap:4pt; }
+  .rung { border:1.5px solid var(--line); border-radius:8px; padding:5pt 9pt; font-size:9.5pt; color:var(--muted); background:#fff; }
+  .rung b { display:inline-block; width:0.55in; color:var(--navy); }
+  .rung.on { background:var(--navy); border-color:var(--navy); color:#fff; }
+  .rung.on b { color:#fff; }
+  .rung.on span { display:block; margin-left:0.55in; font-size:8pt; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--sky); }
+  .lm-title { text-align:left; letter-spacing:0; font-size:20pt; color:var(--navy); margin:0 0 10pt; }
+  .lm-head { background:none !important; text-align:left; padding:4pt 0 3pt; font-size:9.5pt; letter-spacing:1.4px; border-bottom:2px solid currentColor; }
+  .lm-head.red { color:var(--coral); }
+  .lm-head.blue { color:var(--purple); }
+  .lm-head.green { color:var(--navy); }
+  .lm-body { background:#fff; border:1px solid var(--line); border-radius:8px; }
+  /* cover */
+  .cover { display:flex; }
+  .cv-side { width:2.9in; height:100%; background:var(--navy); color:#fff; padding:0.75in 0.45in 0.6in 0.55in; display:flex; flex-direction:column; }
+  .cv-tier { margin-top:0.9in; border:1.5px solid rgba(255,255,255,.35); border-radius:12px; padding:12pt 12pt; }
+  .cv-tier .t1 { font-size:15pt; font-weight:800; letter-spacing:1px; }
+  .cv-tier .t2 { font-size:10.5pt; margin-top:2pt; }
+  .cv-tier .t3 { font-size:8.5pt; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--sky); margin-top:8pt; }
+  .cv-by { margin-top:auto; font-size:10pt; line-height:1.3; }
+  .cv-by .lbl, .bk-band .lbl { font-size:8.5pt; font-weight:700; text-transform:uppercase; letter-spacing:1.4px; color:var(--sky); margin-bottom:6pt; }
+  .cv-by > div { margin-bottom:7pt; }
+  .cv-by span { display:block; font-size:8.5pt; color:#c9d3e3; }
+  .cv-date { margin-top:12pt; font-weight:700; font-size:10pt; letter-spacing:1.4px; text-transform:uppercase; color:var(--coral); }
+  .cv-main { flex:1; padding:1.35in 0.7in 0.6in 0.6in; position:relative; }
+  .cv-kick { font-size:10pt; font-weight:700; text-transform:uppercase; letter-spacing:2px; color:var(--coral); }
+  .cv-main h1 { font-size:50pt; font-weight:800; letter-spacing:-1px; line-height:1; margin-top:8pt; color:var(--navy); }
+  .cv-main h1 sup { font-size:20pt; vertical-align:top; position:relative; top:6pt; }
+  .cv-sub { font-size:22pt; font-weight:700; color:var(--purple); line-height:1.2; margin-top:10pt; font-family:'Inter Display','Inter',sans-serif; }
+  .cv-rule { width:0.8in; height:5px; background:var(--sky); border-radius:3px; margin:18pt 0 14pt; }
+  .cv-desc { font-size:12pt; color:var(--muted); max-width:4.2in; }
+  .cv-phones { position:absolute; left:0.6in; right:0.5in; bottom:0.75in; display:flex; gap:12pt; align-items:flex-end; }
+  .cv-phones img { width:1.22in; border-radius:16px; box-shadow:0 6px 18px rgba(18,41,74,.22); }
+  .cv-phones img:nth-child(2) { margin-bottom:0.35in; }
+  /* back */
+  .bk-top { position:absolute; left:0.85in; right:0.85in; top:1.3in; display:flex; gap:0.45in; align-items:center; }
+  .bk-img { width:2.6in; height:2.6in; border-radius:50%; flex:0 0 auto; }
+  .bk-txt p { margin-bottom:6pt; }
+  .bk-band { position:absolute; left:0; right:0; bottom:0; height:3.1in; background:var(--navy); color:#fff; padding:0.6in 0.85in; display:flex; justify-content:space-between; font-size:10.5pt; line-height:1.55; border-top:0.12in solid var(--sky); }
+
 </style>
 </head>
 <body>
 
 <!-- ============ 1. COVER ============ -->
-<section class="page">
-  <svg style="position:absolute;inset:0" width="100%" height="100%" viewBox="0 0 850 1100" preserveAspectRatio="none">
-    <path d="M400 0 C 650 40, 820 180, 850 350 L 850 0 Z" fill="#6F61A8"/>
-    <path d="M470 0 C 690 50, 820 170, 850 300 L 850 280 C 815 160, 680 45, 500 0 Z" fill="#72B4E4"/>
-    <path d="M0 860 C 40 1000, 160 1080, 280 1100 L 0 1100 Z" fill="#6F61A8"/>
-    <path d="M0 830 C 50 980, 170 1070, 320 1100 L 280 1100 C 160 1080, 40 1000, 0 880 Z" fill="#72B4E4"/>
-  </svg>
-  <div style="position:absolute;left:0.95in;top:1.25in"><img class="logo-img lg" src="img/speechlp-logo.png" alt="SpeechLP"></div>
-  <div class="cover-title">
-    <h1>SpeechLP&reg;</h1>
-    <div class="sub">Research Foundation &amp; Logic Model</div>
-    <div class="tag">ESSA Tier 4 &ldquo;Demonstrates a Rationale&rdquo; Evidence Packet</div>
+<section class="page cover">
+  <div class="cv-side">
+    <img src="img/speechlp-logo-white.png" alt="SpeechLP" style="height:0.62in">
+    <div class="cv-tier"><div class="t1">ESSA Tier 4</div><div class="t2">Demonstrates a Rationale</div><div class="t3">Independent review pending</div></div>
+    <div class="cv-by"><div class="lbl">Prepared by</div>
+      <div>Mari Gottlieb, M.A., CCC-SLP<span>Cofounder and Co-CEO</span></div>
+      <div>Alissa Fox, M.S., CCC-SLP<span>Cofounder and Co-CEO</span></div>
+      <div>Shail Silver<span>Cofounder and Chairman</span></div>
+    </div>
+    <div class="cv-date">November 2026</div>
   </div>
-  <div style="position:absolute;left:1.0in;top:8.25in"><div class="pending"><div class="p1">ESSA TIER 4</div><div class="p2">Demonstrates a Rationale</div><div class="p3">Third-party review pending</div></div></div>
-  <div style="position:absolute;right:0.95in;top:7.95in;text-align:right;font-size:10.5pt;line-height:1.35">
-    <b>Prepared by:</b><br>
-    <div style="margin-top:5pt">Mari Gottlieb, M.A., CCC-SLP<br><span style="font-size:9pt;color:var(--muted)">Cofounder and Co-CEO</span></div>
-    <div style="margin-top:5pt">Alissa Fox, M.S., CCC-SLP<br><span style="font-size:9pt;color:var(--muted)">Cofounder and Co-CEO</span></div>
-    <div style="margin-top:5pt">Shail Silver<br><span style="font-size:9pt;color:var(--muted)">Cofounder and Chairman</span></div>
-    <b style="color:var(--coral);display:block;margin-top:7pt">NOVEMBER 2026</b>
-  </div>
-</section>
-
-<!-- ============ 2. THIRD-PARTY REVIEW PAGE ============ -->
-<section class="page" style="border:12px solid #1d1d2b">
-  <div style="position:absolute;inset:0.55in 0.75in;display:flex;flex-direction:column;align-items:center;text-align:center">
-    <div class="pending" style="margin-top:0.3in"><div class="p1">ESSA TIER 4</div><div class="p2">Demonstrates a Rationale</div><div class="p3">Third-party review pending</div></div>
-    <div style="font-size:21pt;font-weight:800;letter-spacing:4px;margin-top:0.35in">DEMONSTRATES A RATIONALE</div>
-    <div style="font-size:12pt;letter-spacing:2px;margin-top:6pt">ESSA Tier 4 Evidence Statement for SpeechLP</div>
-    <div style="margin:0.35in 0"><img class="logo-img lg" src="img/speechlp-logo.png" alt="SpeechLP"></div>
-    <p style="font-size:12.5pt;line-height:1.75;letter-spacing:.4px;text-align:justify">
-      This packet documents how SpeechLP&rsquo;s design is grounded in published research on speech sound
-      development and intervention, describes the program&rsquo;s features and intended outcomes in a logic
-      model, and outlines a planned study of its effects. Together these components address the
-      Every Student Succeeds Act (ESSA) criteria for Tier 4, &ldquo;<b><u>Demonstrates a Rationale</u></b>.&rdquo;
-    </p>
-    <p style="text-align:center;margin-top:0.3in;font-size:12pt;color:var(--muted)"><i>Independent third-party review pending.</i></p>
-    <div style="display:flex;gap:0.6in;margin-top:auto;margin-bottom:0.2in;font-size:10.5pt">
-      <div style="width:2.4in;border-top:1.5px solid var(--ink);padding-top:5pt"><b>Reviewer name, credentials</b><br>Organization</div>
-      <div style="width:1.8in;border-top:1.5px solid var(--ink);padding-top:5pt"><b>DATE</b></div>
+  <div class="cv-main">
+    <div class="cv-kick">Evidence Packet</div>
+    <h1>SpeechLP<sup>&reg;</sup></h1>
+    <div class="cv-sub">Research Foundation<br>&amp; Logic Model</div>
+    <div class="cv-rule"></div>
+    <p class="cv-desc">How an SLP-built speech practice app connects each of its features to published research, and how its effects will be measured.</p>
+    <div class="cv-phones">
+      <img src="img/path-level2-day.jpg" alt="Learning path">
+      <img src="img/word-preview.jpg" alt="Word preview">
+      <img src="img/img_6580.jpg" alt="Speaking game">
     </div>
   </div>
 </section>
 
 <!-- ============ EXECUTIVE SUMMARY ============ -->
 <section class="page">
-  <div class="band"><h1>Executive<br>Summary</h1><img class="logo-img" src="img/speechlp-logo-white.png" alt="SpeechLP"></div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Executive Summary</span></div>
+  <div class="ttl"><h1>Executive Summary</h1></div>
   <div class="inner exec" style="top:1.7in;bottom:0.65in">
     <p style="font-weight:700;font-size:10.6pt;line-height:1.45;margin-bottom:4pt">SpeechLP is a mobile and web app built by practicing speech-language
     pathologists, that gives children frequent, structured, and measured practice of speech sounds at home and at school.
@@ -216,12 +263,13 @@
       <div style="flex:1;background:var(--panel);padding:8pt 10pt;text-align:center"><div style="font-size:18pt;font-weight:800;color:var(--indigo)">+5.5 pp</div><div style="font-size:8.5pt">app-scored accuracy, month 1 to 2 (n = 101)</div></div>
     </div>
   </div>
-  <div class="footer"><div>Copyright &copy; 2026 SpeechLP<br>All rights reserved.</div><div class="pg">1</div><img class="logo-img sm" src="img/speechlp-logo.png" alt="SpeechLP"></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">2</div></div>
 </section>
 
 <!-- ============ 3. UNDERSTANDING ESSA ============ -->
 <section class="page">
-  <div class="band"><h1>Understanding<br>ESSA Evidence</h1><img class="logo-img" src="img/speechlp-logo-white.png" alt="SpeechLP"></div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Understanding ESSA Evidence</span></div>
+  <div class="ttl"><h1>Understanding ESSA Evidence</h1></div>
   <div class="inner" style="top:1.85in">
     <p style="font-weight:700;font-size:11.5pt;line-height:1.55">Educators search for high-quality, evidence-based interventions to strengthen grant applications,
     to support comprehensive and targeted schools, and to implement new programming. Evidence requirements
@@ -241,7 +289,12 @@
     </div>
 
     <div style="display:flex;gap:22pt;align-items:center;margin-top:20pt">
-      <div class="pending" style="flex:0 0 2.1in"><div class="p1">ESSA TIER 4</div><div class="p2">Demonstrates a Rationale</div><div class="p3">Third-party review pending</div></div>
+      <div class="ladder">
+        <div class="rung"><b>Tier 1</b>Strong</div>
+        <div class="rung"><b>Tier 2</b>Moderate</div>
+        <div class="rung"><b>Tier 3</b>Promising</div>
+        <div class="rung on"><b>Tier 4</b>Demonstrates a rationale<span>This packet</span></div>
+      </div>
       <div>
         <p>When speech-language tools are built on what is known about how children acquire and practice
         speech sounds, families, teachers, and SLPs can extend high-quality practice well beyond the therapy
@@ -250,13 +303,12 @@
       </div>
     </div>
   </div>
-  <div class="footer"><div>Copyright &copy; 2026 SpeechLP<br>All rights reserved.</div><div class="pg">2</div><img class="logo-img sm" src="img/speechlp-logo.png" alt="SpeechLP"></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">3</div></div>
 </section>
 
 <!-- ============ 4. PRODUCT OVERVIEW ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Product Overview</span></div>
   <div class="inner" style="top:1.5in">
     <h2>SpeechLP Supports Speech Sound Development</h2>
     <div class="feat" style="padding-top:4pt">
@@ -279,16 +331,15 @@
     <div class="voice r"><div class="avatar" style="flex:0 0 0.6in;height:0.6in;font-size:17pt;background:var(--amber)">P</div>
       <div class="bubble"><div class="q" style="font-style:normal;color:var(--ink)">&ldquo;I honestly didn&rsquo;t think I&rsquo;d find a speech therapy app my daughter would actually like, but this has been a total surprise. She really enjoys practicing her sounds with it, and we&rsquo;ve already seen so much improvement.&rdquo;</div><b>Sheddy4U</b><br>SpeechLP parent (App Store review)</div></div>
   </div>
-  <div class="footer"><div>Copyright &copy; 2026 SpeechLP<br>All rights reserved.</div><div class="pg">3</div><img class="logo-img sm" src="img/speechlp-logo.png" alt="SpeechLP"></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">4</div></div>
 </section>
 
 
 <!-- ============ 6. RESEARCH SUMMARY p1 ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none" style="height:1.0in"><path d="M0 0 H850 V60 C 650 40, 450 100, 0 70 Z" fill="#6F61A8"/><path d="M0 70 C 450 100, 650 40, 850 60 V68 C 650 50, 450 110, 0 78 Z" fill="#72B4E4"/></svg>
-  <div class="inner" style="top:1.15in">
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Research Summary</span></div><div class="inner" style="top:1.15in">
     
-    <h2 style="text-align:center;font-size:14pt">SpeechLP&reg; Foundational Research Summary</h2>
+    <div class="kick">Foundational Research Summary</div>
     <h2 style="margin-top:12pt">Introduction</h2>
     <p>Speech sound disorders are among the most common communication difficulties of childhood. In a large
     population-based sample, Shriberg, Tomblin, and McSweeny (1999) found that about 3.8% of 6-year-olds had
@@ -310,13 +361,12 @@
     would typically be expected to produce. Identifying which sounds are in error is the starting point for selecting
     intervention targets (McLeod &amp; Baker, 2017).</p>
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 1</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">5</div></div>
 </section>
 
 <!-- ============ 7. RESEARCH SUMMARY p2 ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Research Summary</span></div>
   <div class="inner">
     <p>SpeechLP has screeners for each age from 3 to 9, each about 15 words long, that sample the speech sounds children
     are expected to produce by that age. Ages 3, 4, and 5 each have their own set of sounds, reflecting the period when
@@ -334,13 +384,12 @@
     (fronting), and practice tips. Sample report; identifiers removed.</div>
 
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 2</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">6</div></div>
 </section>
 
 <!-- ============ RESEARCH SUMMARY (feature 2) ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Research Summary</span></div>
   <div class="inner">
     <h3 style="margin-top:0">2. Expert Modeling Before Every Word</h3>
     <p>Learning a new speech movement benefits from clear instruction and a model to imitate. Motor learning
@@ -362,13 +411,12 @@
       sound. Right: the &ldquo;Words in this game&rdquo; preview, with the target sound highlighted and a button to hear each word.</div>
     </div>
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 3</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">7</div></div>
 </section>
 
 <!-- ============ 8. RESEARCH SUMMARY p3 ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Research Summary</span></div>
   <div class="inner">
     <h3 style="margin-top:0">3. High-Dose Practice From a Library of 1,500+ Words</h3>
     <p>The number of practice trials matters. In a small study of two children with childhood apraxia of speech, targets practiced at higher production frequency were learned more quickly (Edeal &amp; Gildersleeve-Neumann, 2011), and a systematic review found that higher treatment intensity tended to yield better outcomes, although the evidence base is small (Kaipa &amp; Peterson, 2016). How practice is distributed also matters:
@@ -389,13 +437,12 @@
     </div>
 
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 4</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">8</div></div>
 </section>
 
 <!-- ============ RESEARCH SUMMARY p4 (feature 4) ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Research Summary</span></div>
   <div class="inner">
     <h3 style="margin-top:0">4. Motivating, Purposeful Game-Based Practice</h3>
     <p>Repetitive drill can be hard for young children to sustain. A review of empirical studies found that gamification
@@ -424,13 +471,12 @@
     acceptance model has not yet been validated against SLP ratings; that validation is the first planned study, and SpeechLP is
     working to fine-tune the model, with research results guiding where it needs to improve. A recent model update improved recognition across consonants, and validation will show where accuracy still lags.  SpeechLP never hears, receives, or stores a child&rsquo;s audio on its servers.</p>
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 5</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">9</div></div>
 </section>
 
 <!-- ============ RESEARCH SUMMARY p5 (feature 5) ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Research Summary</span></div>
   <div class="inner">
     <h3 style="margin-top:0">5. Connecting Home, School, and the SLP Through Assignment and Progress Data</h3>
     <p>Parents and caregivers can play a meaningful role in speech intervention. A review of parent involvement in
@@ -455,13 +501,12 @@
     </div>
 
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 6</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">10</div></div>
 </section>
 
 <!-- ============ INITIAL EVIDENCE ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Initial Evidence</span></div>
   <div class="inner evid">
     <h2 style="margin-top:0">Initial Evidence: A Descriptive Retrospective Study</h2>
     <p>SpeechLP published a retrospective observational study of routine practice records from January 22 through October 7,
@@ -515,13 +560,12 @@
     <p style="font-size:9.4pt;color:var(--muted)">Full manuscript and aggregate data (CC BY 4.0):
     speechlp.com/research/articulation-practice-two-months &middot; https://doi.org/10.5281/zenodo.23932485</p>
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 7</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">11</div></div>
 </section>
 
 <!-- ============ PLANNED EVALUATION ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Planned Evaluation</span></div>
   <div class="inner dense">
     <h2 style="margin-top:0">Planned Evaluation</h2>
     <p>SpeechLP is committed to building evidence beyond Tier 4 and is inviting university research partners to two starting studies. In each, SpeechLP provides practice data, the app
@@ -549,14 +593,13 @@
     improved untreated, simpler sounds (Maggu et al., 2021), but this does not establish transfer from every form of app
     practice. Outcome studies will therefore measure untrained words and connected speech rather than relying on in-app scores.</p>
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 8</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">12</div></div>
 </section>
 
 
 <!-- ============ 10. RESEARCH SUMMARY p5 ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Implementation</span></div>
   <div class="inner">
     <h3 style="margin-top:0">Implementation and Instructional Support</h3>
     <p>SpeechLP runs on iPhone and iPad and in a web browser, so children can practice at home, in the classroom, or in the therapy room.
@@ -581,15 +624,14 @@
     study found higher automated accuracy scores on matched sounds in a second month of use among returning users, and the logic model and planned evaluation provide a clear rationale for its expected impact and a path to building stronger evidence
     of effectiveness.</p>
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 9</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">13</div></div>
 </section>
 
 <!-- ============ 11. LOGIC MODEL p1 ============ -->
 <section class="page">
-  <svg style="position:absolute;left:0;top:0" width="2.2in" height="1.8in" viewBox="0 0 220 180"><path d="M0 0 H220 C 120 20, 30 80, 0 180 Z" fill="#6F61A8"/><path d="M0 180 C 30 80, 120 20, 220 0 H190 C 110 18, 25 70, 0 150 Z" fill="#72B4E4"/></svg>
-  <div class="inner" style="top:0.55in;bottom:0.7in">
-    <div style="text-align:center"><img class="logo-img md" src="img/speechlp-logo.png" alt="SpeechLP"></div>
-    <div class="lm-title">SpeechLP Logic Model</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Logic Model</span></div>
+  <div class="inner" style="top:1.0in;bottom:0.7in">
+        <div class="lm-title">SpeechLP Logic Model</div>
     <div class="lm-head red">PROBLEM STATEMENT</div>
     <div class="lm-body"><p>Speech sound disorders are among the most common communication difficulties of childhood, and
     untreated or persistent errors can affect a child&rsquo;s intelligibility, literacy, confidence, and participation in school.
@@ -621,14 +663,13 @@
       </ul></div></div>
     </div>
   </div>
-  <div class="footer"><div>Copyright &copy; 2026 SpeechLP<br>All rights reserved.</div><div class="pg">1</div><div></div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">14</div></div>
 </section>
 
 <!-- ============ 12. LOGIC MODEL p2 ============ -->
 <section class="page">
-  <svg style="position:absolute;right:0;top:0" width="2.2in" height="1.8in" viewBox="0 0 220 180"><path d="M220 0 H0 C 100 20, 190 80, 220 180 Z" fill="#6F61A8"/><path d="M220 180 C 190 80, 100 20, 0 0 H30 C 110 18, 195 70, 220 150 Z" fill="#72B4E4"/></svg>
-  <div class="inner" style="top:0.55in;bottom:0.7in">
-    <div style="text-align:center;margin-bottom:10pt"><img class="logo-img md" src="img/speechlp-logo.png" alt="SpeechLP"></div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">Logic Model</span></div>
+  <div class="inner" style="top:1.0in;bottom:0.7in">
     <div class="lm-head blue">OUTPUTS</div>
     <div class="lm-body"><ul>
       <li>Each child&rsquo;s tricky sounds are identified relative to age expectations.</li>
@@ -664,13 +705,12 @@
       <li>Children with suspected speech sound disorders are also evaluated and served by a licensed SLP where available.</li>
     </ul></div>
   </div>
-  <div class="footer"><div>Copyright &copy; 2026 SpeechLP<br>All rights reserved.</div><div class="pg">2</div><div></div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">15</div></div>
 </section>
 
 <!-- ============ 13. REFERENCES ============ -->
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">References</span></div>
   <div class="inner refs refs2" style="top:1.35in;bottom:0.55in">
     <h3 style="margin-top:0">References</h3>
     <p>Allen, M. M. (2013). Intervention efficacy and intensity for children with speech sound disorder. <i>Journal of Speech, Language, and Hearing Research, 56</i>(3), 865&ndash;877. https://doi.org/10.1044/1092-4388(2012/11-0076)</p>
@@ -696,12 +736,11 @@
     <p>Lin, Y.-S., Tseng, S.-C., &amp; Jang, J.-S. R. (2024). Leveraging phonemic transcription and Whisper toward clinically significant indices for automatic child speech assessment. In <i>Proceedings of Interspeech 2024</i>. https://doi.org/10.21437/Interspeech.2024-1887</p>
     <p>Maas, E., Robin, D. A., Austermann Hula, S. N., Freedman, S. E., Wulf, G., Ballard, K. J., &amp; Schmidt, R. A. (2008). Principles of motor learning in treatment of motor speech disorders. <i>American Journal of Speech-Language Pathology, 17</i>(3), 277&ndash;298. https://doi.org/10.1044/1058-0360(2008/025)</p>
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 10</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">16</div></div>
 </section>
 
 <section class="page">
-  <svg class="wave" viewBox="0 0 850 135" preserveAspectRatio="none"><path d="M0 0 H850 V95 C 650 70, 450 135, 0 100 Z" fill="#6F61A8"/><path d="M0 100 C 450 135, 650 70, 850 95 V104 C 650 80, 450 145, 0 110 Z" fill="#72B4E4"/></svg>
-  <div class="wave-title">SpeechLP: ESSA Evidence Packet</div>
+  <div class="rh"><img src="img/speechlp-logo.png" alt="SpeechLP"><span class="rh-l">ESSA Tier 4 Evidence Packet</span><span class="rh-r">References</span></div>
   <div class="inner refs refs2" style="top:1.35in;bottom:0.55in">
     <h3 style="margin-top:0">References (continued)</h3>
     <p>Maggu, A. R., Kager, R., To, C. K. S., Kwan, J. S. K., &amp; Wong, P. C. M. (2021). Effect of complexity on speech sound development: Evidence from meta-analysis review of treatment-based studies. <i>Frontiers in Psychology, 12</i>, 651900. https://doi.org/10.3389/fpsyg.2021.651900</p>
@@ -730,36 +769,33 @@
     <p>Williams, A. L. (2012). Intensity in phonological intervention: Is there a prescribed amount? <i>International Journal of Speech-Language Pathology, 14</i>(5), 456&ndash;461. https://doi.org/10.3109/17549507.2012.688866</p>
     <p style="text-indent:0;padding-left:0;margin-top:12pt;color:var(--muted)"><i>This packet was drafted with AI assistance and reviewed by the authors.</i></p>
   </div>
-  <div class="footer" style="justify-content:flex-end"><div class="pg">Foundational Research Summary, Page 11</div></div>
+  <div class="footer"><div>SpeechLP &middot; ESSA Tier 4 Evidence Packet &middot; &copy; 2026 SpeechLP</div><div class="pg">17</div></div>
 </section>
 
 <!-- ============ 14. BACK COVER ============ -->
-<section class="page">
-  <svg style="position:absolute;inset:0" width="100%" height="100%" viewBox="0 0 850 1100" preserveAspectRatio="none">
-    <path d="M580 0 C 720 40, 820 120, 850 210 L 850 0 Z" fill="#6F61A8"/>
-    <path d="M630 0 C 750 40, 830 110, 850 170 L 850 150 C 825 100, 740 35, 660 0 Z" fill="#72B4E4"/>
-    <path d="M0 740 C 20 940, 200 1060, 460 1100 L 0 1100 Z" fill="#6F61A8"/>
-    <path d="M0 700 C 30 920, 220 1050, 500 1100 L 460 1100 C 200 1060, 20 940, 0 760 Z" fill="#72B4E4"/>
-  </svg>
-  <img src="img/speechlp-penguins.jpg" alt="SpeechLP penguins" style="position:absolute;right:1.25in;top:1.1in;width:2.7in;height:2.7in;border-radius:50%">
-  <div style="position:absolute;right:0.95in;top:4.15in;text-align:right;width:4.6in">
-    <img class="logo-img lg" src="img/speechlp-logo.png" alt="SpeechLP">
-    <p style="text-align:right;letter-spacing:.6px;margin-top:14pt"><b>SpeechLP</b> helps children practice clear speech with SLP-led
-    video lessons, a 1,500+ word library, and games they&rsquo;ll actually want to play.</p>
-    <p style="text-align:right;font-weight:700">For additional information about SpeechLP visit:<br>
-    <u>www.speechlp.com</u></p>
-    <div style="margin-top:18pt"><img src="img/speechtherapist-logo.png" alt="SpeechTherapist.app" style="height:0.42in"></div>
-    <p style="text-align:right;margin-top:6pt">SLPs: assign practice and track student progress at <b>SpeechTherapist.app</b></p>
-    <p style="text-align:right;font-size:9.5pt;color:var(--muted);margin-top:12pt">Research partnership inquiries: alissa@speechlp.com</p>
-    <div style="margin-top:14pt;font-size:9.2pt;line-height:1.45;color:var(--ink)"><b>The SpeechLP team</b><br>
+<section class="page back">
+  <div class="bk-top">
+    <img src="img/speechlp-penguins.jpg" alt="SpeechLP penguins" class="bk-img">
+    <div class="bk-txt">
+      <img class="logo-img lg" src="img/speechlp-logo.png" alt="SpeechLP">
+      <p style="margin-top:14pt"><b>SpeechLP</b> helps children practice clear speech with SLP-led
+      video lessons, a 1,500+ word library, and games they&rsquo;ll actually want to play.</p>
+      <p><b>Learn more:</b> www.speechlp.com</p>
+      <div style="margin-top:16pt"><img src="img/speechtherapist-logo.png" alt="SpeechTherapist.app" style="height:0.42in"></div>
+      <p style="margin-top:6pt">SLPs: assign practice and track student progress at <b>SpeechTherapist.app</b></p>
+    </div>
+  </div>
+  <div class="bk-band">
+    <div><div class="lbl">The SpeechLP team</div>
     Mari Gottlieb, M.A., CCC-SLP &middot; Cofounder &amp; Co-CEO<br>
     Alissa Fox, M.S., CCC-SLP &middot; Cofounder &amp; Co-CEO<br>
     Shail Silver &middot; Cofounder &amp; Chairman<br>
     Jabali Ndungu &middot; Head of Engineering<br>
     Matthew Siu &middot; Software Engineer<br>
     Cindy Cheng &middot; UX/UI Designer</div>
+    <div style="text-align:right"><div class="lbl">Research partnerships</div>
+    Alissa Fox, M.S., CCC-SLP<br>alissa@speechlp.com<br>www.speechlp.com</div>
   </div>
 </section>
-
 </body>
 </html>
