@@ -12,7 +12,7 @@ V={
   <li><b>A district contact,</b> such as the special education or related-services lead.</li>
   <li><b>Research approval</b> through the district&rsquo;s process, with an independent university evaluator leading the study.</li>
   <li><b>A signed data privacy agreement</b> and any state student-privacy documents.</li>''',
- FIT='''<p><b>Fit with district priorities.</b> A pilot supports literacy goals, since clear speech sounds and sound awareness are building blocks for phonics and decoding. It also helps SLPs extend practice between sessions when speech-language staff are in short supply, and gives SLPs data on home practice for students they serve.</p>''',
+ FIT='''<p><b>Fit with district priorities.</b> A pilot supports literacy goals, since clear speech sounds and sound awareness are building blocks for phonics and decoding. It also helps SLPs extend practice between sessions when speech-language staff are in short supply, and gives SLPs data on home practice for students they serve. SpeechLP can also fit within a multi-tiered system of supports (MTSS), for example as part of Tier 2 or Tier 3 intervention, and in preschool classroom centers.</p>''',
  PILOT='''  <li><b>Who:</b> SLPs at two or more elementary schools and students on their caseloads working on speech sounds, for at least 10 weeks.</li>
   <li><b>How:</b> SLPs choose each student&rsquo;s target sounds in SpeechTherapist.app; students practice at home with a caregiver, and in school where the SLP chooses.</li>
   <li><b>Evaluator:</b> an independent university researcher leads the design, ethics approval, and analysis.</li>''',
