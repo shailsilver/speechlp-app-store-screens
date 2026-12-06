@@ -12,10 +12,8 @@ V={
   <li><b>A district contact,</b> such as the special education or related-services lead.</li>
   <li><b>Research approval</b> through the district&rsquo;s process, with an independent university evaluator leading the study.</li>
   <li><b>A signed data privacy agreement</b> and any state student-privacy documents.</li>''',
- FIT='''<p><b>Fit with district priorities.</b> A pilot supports literacy goals, since clear speech sounds and sound awareness are building blocks for phonics and decoding. It also helps SLPs extend practice between sessions when speech-language staff are in short supply, and gives SLPs data on home practice for students they serve. SpeechLP can also fit within a multi-tiered system of supports (MTSS), for example as part of Tier 2 or Tier 3 intervention, and in preschool classroom centers.</p>''',
- PILOT='''  <li><b>Who:</b> SLPs at two or more elementary schools and students on their caseloads working on speech sounds, for at least 10 weeks.</li>
-  <li><b>How:</b> SLPs choose each student&rsquo;s target sounds in SpeechTherapist.app; students practice at home with a caregiver, and in school where the SLP chooses.</li>
-  <li><b>Evaluator:</b> an independent university researcher leads the design, ethics approval, and analysis.</li>''',
+ FIT='''A pilot supports literacy goals and helps SLPs extend practice when speech-language staff are in short supply.''',
+ PILOT='''  <li><b>Who and how:</b> SLPs at two or more elementary schools assign target sounds in SpeechTherapist.app to students on their caseloads, who practice at home and in school. An independent university researcher leads the design, ethics approval, and analysis.</li>''',
  PRIVACY='For a pilot, SpeechLP signs the district&rsquo;s data privacy agreement, uses student data only for the pilot, and never sells or advertises with it.',
  NEXT='a 30-minute call with your special education or related-services team to see whether a pilot fits.',
  OUT='SpeechLP_District_Partnership_Brief'),
@@ -29,7 +27,7 @@ V={
   <li><b>A district contact</b> in special education or related services.</li>
   <li><b>Research approval</b> through the Office of Shared Accountability&rsquo;s research request process, submitted with our university evaluator.</li>
   <li><b>A signed BPS Data Privacy Agreement</b>, with the Parents&rsquo; Bill of Rights and supplemental information required under New York Education Law &sect;2-d.</li>''',
- FIT='''<p><b>Fit with Buffalo&rsquo;s priorities.</b> A pilot would support academic excellence and the whole child, two priorities of the district&rsquo;s strategic plan, <i>Moving Forward Together</i>. It also connects to the district&rsquo;s science-of-reading work: clear speech sounds and sound awareness are building blocks for phonics and decoding. And it would help SLPs extend practice between sessions at a time when speech-language staff are in high demand.</p>''',
+ FIT='''A pilot would support the district&rsquo;s strategic plan, <i>Moving Forward Together</i>, and its science-of-reading work.''',
  PILOT='''  <li><b>Who:</b> SLPs at two or more Buffalo elementary schools and K&ndash;2 students on their caseloads working on speech sounds, for at least 10 weeks.</li>
   <li><b>How:</b> SLPs choose each student&rsquo;s target sounds in SpeechTherapist.app; students practice at home with a caregiver, and in school where the SLP chooses.</li>
   <li><b>Evaluator:</b> an independent researcher, ideally from a Western New York university, leads the design, ethics approval, and analysis.</li>''',
