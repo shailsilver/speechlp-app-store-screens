@@ -261,7 +261,8 @@ article ul.list li::before{content:"";position:absolute;left:4px;top:.62em;width
 
 /* Product feature rows */
 .product-intro{display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:var(--radius);padding:18px 20px;margin:4px 0 26px;font-size:15px}
-.feature{display:grid;grid-template-columns:150px 1fr;gap:28px;align-items:center;padding:22px 0;border-bottom:1px dashed var(--line)}
+.feature .media{display:flex;flex-direction:column;align-items:center}
+.feature{display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px;align-items:center;padding:22px 0;border-bottom:1px dashed var(--line)}
 .feature:last-of-type{border-bottom:0}
 .feature .num{font:700 12.5px 'Funnel Sans';letter-spacing:.08em;text-transform:uppercase;color:var(--indigo);margin-bottom:4px}
 .feature h3{margin:0 0 8px;font-size:21px}
@@ -302,6 +303,12 @@ body.clean .shot-needed b{color:var(--muted)}
 .st-logo{background:#fff;border-radius:12px;padding:6px 10px;display:inline-block;margin-bottom:10px}
 .st-logo img{height:26px;width:auto}
 @media (max-width:560px){.report{grid-template-columns:1fr}}
+.privacy{background:#F3FBF9;border:1px solid #CDEFE8;border-radius:14px;padding:14px 18px;margin-top:12px;font-size:14.5px}
+.privacy b{display:block;color:var(--ink);margin-bottom:6px;font:700 15.5px 'Funnel Display'}
+.privacy ul{padding-left:18px}.privacy li{margin-bottom:4px}
+.st-card{width:190px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:var(--shadow)}
+.st-card img{width:100%;height:auto;border-radius:8px}
+.st-card .lg{height:18px;width:auto;margin:2px 0 6px}
 /* Clinician corner */
 .clinician{background:linear-gradient(180deg,#1E1A4D 0%,#26206A 100%);color:#D9D6F5;border-radius:28px;padding:44px 44px 36px;margin:8px -20px 0;border:0!important}
 .clinician h2,.clinician h3,.clinician h4,.clinician strong{color:#fff}
@@ -658,23 +665,24 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
       <div class="feature">
         <div class="media">
           <div class="phone crop" style="width:150px;margin-bottom:10px"><img src="assets/choose-sounds-crop.webp" alt="SpeechLP game header with a Choose sounds link" width="585" height="210"></div>
-          <div class="wordprev"><img src="assets/words-in-this-game.webp" alt="Words in this game panel showing the target sound s and words sandwich, square, star, sad and soda, each with a speaker button" width="560" height="498"></div>
+          <div class="shot-needed" style="height:170px;aspect-ratio:auto"><span>📷</span><b>Screenshot needed</b>“Words in this game” with /k/ or /g/ words</div>
         </div>
         <div>
           <div class="num">Step 2</div>
           <h3>Choose target sounds, such as k and g</h3>
           <p>Families and SLPs can pick the sounds to practice with <strong>Choose sounds</strong>. For a child working on fronting, that’s often <span class="ipa">k</span> and <span class="ipa">g</span>, but follow your SLP’s recommendation if your child is in therapy.</p>
-          <p>Before each game, a <strong>“Words in this game”</strong> panel previews every practice word with the target sound highlighted and a speaker button to hear it.</p>
+          <p>Before each game, a <strong>“Words in this game”</strong> panel previews every practice word, such as <em>key</em>, <em>cup</em> or <em>go</em>, with the target sound highlighted and a speaker button to hear it.</p>
           
         </div>
       </div>
 
       <div class="feature">
-        <div class="media"><div class="shot-needed"><span>📷</span><b>Screenshot needed</b>Word-position / blends settings</div></div>
+        <div class="media"><div class="phone"><img src="assets/target-sounds-setup.webp" alt="SpeechLP Target Sounds Setup screen: a grid of sounds with Initial, Medial, Final and Blends columns; /k/ initial is selected, and the Save button reads Save (62 words)" width="390" height="845"></div></div>
         <div>
           <div class="num">Step 3</div>
           <h3>Practice at the right word position</h3>
           <p>SpeechLP’s library of <strong>1,500+ words</strong> is organized by sound and word position, and <strong>families and SLPs can both choose word positions</strong>, so practice can focus on <span class="ipa">k</span> at the <strong>beginning</strong>, <strong>middle</strong> or <strong>end</strong> of words. SLPs using SpeechTherapist.app can also assign specific <strong>sounds, word positions and blends</strong>.</p>
+          <p>In <strong>Target Sounds Setup</strong>, tick the sound and position you want. Selecting <span class="ipa">k</span> at the beginning of words, for example, gives 62 practice words.</p>
           
         </div>
       </div>
@@ -701,8 +709,16 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
             <figure><div class="phone"><img src="assets/game-pilot-penguin.webp" alt="Pilot Penguin game: Play with your chosen sounds" width="390" height="844"></div><figcaption>Pilot Penguin</figcaption></figure>
             <figure><div class="phone"><img src="assets/game-sentence.webp" alt="Sentence game: Say a sentence with the chosen word" width="390" height="844"></div><figcaption>Sentence</figcaption></figure>
           </div>
-          <p style="font-size:14px;color:var(--muted);margin-top:10px">🔒 SpeechLP never receives or stores your child’s audio. Speech recognition runs on the device where supported.</p>
-          <span class="flag" title="Product/legal: the ESSA packet notes Apple's speech recognition is used as a backup and may process audio on Apple's servers. Have legal approve this parent-facing wording, or add that caveat.">Legal review of privacy wording</span>
+          <div class="privacy">
+            <b>🔒 Your child’s voice stays private</b>
+            <ul>
+              <li>SpeechLP <strong>never receives or stores your child’s audio</strong>. Speech recognition runs on your device where supported.</li>
+              <li>Where Apple’s speech recognition is used as a backup checker, audio may be processed on the device or on Apple’s servers, under Apple’s terms.</li>
+              <li>Transcribed text is stored only as depersonalized data. The optional “Record a run” feature saves recordings on your own device.</li>
+              <li>SpeechLP complies with COPPA, FERPA, HIPAA and PIPEDA. <a href="https://www.speechlp.com/privacy">Read our privacy policy</a>.</li>
+            </ul>
+          </div>
+          <span class="flag" title="Wording is taken from the ESSA packet's privacy section. Align it with the live speechlp.com privacy page and confirm the privacy page URL.">Match privacy page + confirm URL</span>
         </div>
       </div>
 
@@ -712,16 +728,16 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
           <div class="num">Step 6</div>
           <h3>Free levels every day <span class="tag-free">Free</span></h3>
           <p>Children move along a guided learning path with numbered levels and rewards. New families start with <strong>five free levels</strong> on their first day, then get <strong>three free levels every day</strong>, and can <strong>replay earlier levels</strong> anytime. Short daily sessions keep practice light and consistent.</p>
-          <span class="flag" title="Confirm: 5 free levels on the first day, then 3 per day? And when does the daily count reset?">Confirm 5 levels on day one</span>
+          
         </div>
       </div>
 
       <div class="feature">
-        <div class="media"><div class="shot-needed"><span>📷</span><b>Screenshot needed</b>Family view of SLP-assigned practice</div></div>
+        <div class="media"><div class="st-card"><img class="lg" src="assets/speechtherapist-logo.png" alt="SpeechTherapist.app" width="900" height="218"><img src="assets/speechtherapist-progress.webp" alt="SpeechTherapist.app view an SLP sees: 5 home sessions, 120 words practiced, and /k/ 16 of 20 correct" width="900" height="479"></div></div>
         <div>
           <div class="num">Step 7</div>
           <h3>Complete SLP-assigned practice at no cost <span class="tag-free">Free for families</span></h3>
-          <p>If your child’s SLP uses <strong>SpeechTherapist.app</strong>, they can connect with your family account using a code and assign practice that appears in SpeechLP. Families complete assigned practice at no cost.</p>
+          <p>If your child’s SLP uses <strong>SpeechTherapist.app</strong>, they can connect with your family account using a code and assign practice that appears in SpeechLP. Families complete assigned practice at no cost, and your SLP can see how practice is going, including home sessions, words practiced and correct productions for each sound, so therapy time can build on what happens at home.</p>
           
         </div>
       </div>
