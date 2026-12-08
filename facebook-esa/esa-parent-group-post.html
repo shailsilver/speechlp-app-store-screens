@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SpeechLP — Arizona ESA parent group graphic (1080×1080)</title>
+<style>
+  @font-face { font-family: 'Funnel Display'; src: url('assets/FunnelDisplay-Bold.ttf'); font-weight: 700; }
+  @font-face { font-family: 'Inter'; src: url('assets/Inter.woff2'); font-weight: 100 900; }
+
+  :root {
+    --navy: #12294A;
+    --purple: #6F61A8;
+    --sky: #72B4E4;
+    --coral: #E06C66;
+    --cream: #FFF8EE;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1080px; }
+
+  .card {
+    position: relative;
+    width: 1080px; height: 1080px;
+    overflow: hidden;
+    background: var(--cream);
+    font-family: 'Inter', sans-serif;
+    color: var(--navy);
+  }
+
+  /* soft, friendly background shapes */
+  .blob { position: absolute; border-radius: 50%; }
+  .blob.sky   { width: 760px; height: 760px; background: #E3F1FB; left: 160px; top: 250px; }
+  .blob.peach { width: 200px; height: 200px; background: #FDE3DF; right: -70px; top: 300px; }
+  .blob.lilac { width: 180px; height: 180px; background: #ECE8F6; left: -50px; top: 640px; }
+
+  .top {
+    position: absolute; left: 60px; right: 60px; top: 50px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .logo { height: 84px; display: block; }
+  .esa {
+    font-weight: 600; font-size: 20px; letter-spacing: 0.02em;
+    color: var(--purple);
+    background: #fff;
+    border: 2px solid #DAD5EE;
+    border-radius: 999px;
+    padding: 10px 20px 10px 16px;
+    display: flex; align-items: center; gap: 9px;
+  }
+  .esa svg { width: 20px; height: 20px; }
+
+  h1 {
+    position: absolute; left: 0; right: 0; top: 166px;
+    text-align: center;
+    font-family: 'Funnel Display', sans-serif; font-weight: 700;
+    font-size: 56px; line-height: 1.05; letter-spacing: -0.01em;
+    color: var(--navy);
+  }
+
+  .phones {
+    position: absolute; left: 0; right: 0; top: 262px;
+    height: 590px;
+  }
+  .phone {
+    position: absolute;
+    background: #1b1b22;
+    padding: 9px;
+    border-radius: 44px;
+    box-shadow: 0 22px 50px rgba(18,41,74,0.22), 0 4px 12px rgba(18,41,74,0.12);
+  }
+  .phone img { display: block; width: 100%; border-radius: 36px; }
+  .phone.left   { width: 252px; left: 108px; top: 58px; transform: rotate(-5deg); }
+  .phone.right  { width: 252px; right: 108px; top: 58px; transform: rotate(5deg); }
+  .phone.center { width: 272px; left: 404px; top: 0; z-index: 2; }
+
+  .offer {
+    position: absolute; left: 0; right: 0; top: 880px;
+    text-align: center;
+  }
+  .offer .big {
+    display: inline-block;
+    font-family: 'Funnel Display', sans-serif; font-weight: 700;
+    font-size: 54px; line-height: 1;
+    color: #fff;
+    background: var(--purple);
+    border-radius: 999px;
+    padding: 20px 46px 22px;
+    box-shadow: 0 6px 16px rgba(111,97,168,0.18);
+  }
+  .offer .big .free { color: #FFE27A; }
+  .offer .small {
+    margin-top: 18px;
+    font-size: 26px; font-weight: 500;
+    color: #4A5670;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="blob sky"></div>
+  <div class="blob peach"></div>
+  <div class="blob lilac"></div>
+
+  <div class="top">
+    <img class="logo" src="assets/speechlp-logo.png" alt="SpeechLP">
+    <div class="esa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.3l3 3 6-6.3"/></svg>
+      Arizona ESA Vendor
+    </div>
+  </div>
+
+  <h1>Make speech practice fun at home!</h1>
+
+  <div class="phones">
+    <div class="phone left"><img src="../IMG_6580.png" alt="Beary Hungry game"></div>
+    <div class="phone center"><img src="../IMG_6584.png" alt="Pilot Penguin game"></div>
+    <div class="phone right"><img src="../IMG_6582.png" alt="Chicken Little game"></div>
+  </div>
+
+  <div class="offer">
+    <div class="big"><span class="free">3 FREE</span> games every day</div>
+    <div class="small">No subscription required</div>
+  </div>
+</div>
+</body>
+</html>
