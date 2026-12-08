@@ -10,7 +10,7 @@ Fill in the [bracketed] parts before posting.
 
 > Hi everyone! I'm [Name], a speech-language pathologist and co-founder of SpeechLP. Full disclosure: this is our app. With the admins' OK, I wanted to share it because a lot of families ask me how to keep speech practice going at home between sessions.
 >
-> SpeechLP turns speech sound practice into short, playful games. Kids feed a hungry bear, fly with the penguins and more, all while practicing their target sounds. Every child can play 3 games a day for free, with no subscription needed.
+> SpeechLP turns speech sound practice into short, playful games. Kids say their practice words out loud to move through a colorful learning path, then play games like our new submarine adventure, all built around their target sounds. Every child can play 3 games a day for free, with no subscription needed.
 >
 > I'm also offering free 20-minute virtual walkthroughs for families. [I / my co-founder and I] will show you how the app works and how to pick the right sounds for your child, and answer any questions about speech practice at home. No pressure at all.
 >
