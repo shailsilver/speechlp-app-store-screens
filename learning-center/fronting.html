@@ -198,14 +198,18 @@ article ul.list li::before{content:"";position:absolute;left:4px;top:.62em;width
 .ex.meaning{background:#FFF9EF;border-color:#F7E3BF}
 @media (max-width:700px){.examples{grid-template-columns:repeat(2,1fr)}}
 
-/* Mouth diagram */
-.diagram{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:center;background:var(--tint);border-radius:var(--radius);padding:24px;margin:26px 0}
-.diagram svg{width:100%;height:auto}
-.diagram .legend div{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
-.dot{width:14px;height:14px;border-radius:50%;flex:none;margin-top:6px}
-.diagram figcaption{font-size:13px;color:var(--muted);margin-top:4px}
-@media (max-width:640px){.diagram{grid-template-columns:1fr}}
 
+.placecomp{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin:24px 0 12px}
+.pc{border-radius:16px;padding:18px 20px;border:1px solid var(--line)}
+.pc.back{background:#FFF9EF;border-color:#F7E3BF}
+.pc.front{background:var(--tint-2);border-color:#D3E5FF}
+.pc-k{font:600 12px 'Funnel Sans';letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pc-s{font:800 30px 'Funnel Display';margin:4px 0 6px;letter-spacing:.06em}
+.pc.back .s{color:var(--beak)}.pc.front .s{color:var(--sky)}
+.pc p{font-size:15px;margin:0}
+.pc-arrow{align-self:center;font-size:24px;color:var(--muted)}
+.tryit{font-size:15.5px;background:var(--tint);border-radius:14px;padding:14px 18px}
+@media (max-width:640px){.placecomp{grid-template-columns:1fr}.pc-arrow{transform:rotate(90deg);justify-self:center}}
 /* Timeline */
 .timeline{margin:26px 0 8px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 24px 18px}
 .tl-title{font:700 16px 'Funnel Display';color:var(--ink);margin-bottom:18px}
@@ -526,27 +530,12 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
       </div>
       <p style="font-size:15px;color:var(--muted)">Fronting can also happen in the middle or at the end of words: “bucket” → “butet,” “duck” → “dut,” “bag” → “bad.” Some children front only at the beginning of words.</p>
 
-      <figure class="diagram">
-        <div>
-          <svg viewBox="0 0 240 170" role="img" aria-label="Simplified side view of the mouth showing t and d made with the tongue tip near the top teeth, and k and g made with the back of the tongue against the soft palate">
-            <path d="M20 60 Q40 40 70 42 Q120 30 160 46 Q182 54 196 70 Q200 80 194 92" fill="none" stroke="#2A1F7A" stroke-width="3" stroke-linecap="round"/>
-            <path d="M194 92 Q190 102 184 104" fill="none" stroke="#2A1F7A" stroke-width="3" stroke-linecap="round"/>
-            <path d="M24 66 L34 64" stroke="#2A1F7A" stroke-width="3" stroke-linecap="round"/>
-            <path d="M30 104 Q50 80 96 76 Q150 72 180 100 Q196 116 200 150 L40 150 Q26 130 30 104Z" fill="#FFC9D6" stroke="#C2178E" stroke-width="2.5"/>
-            <circle cx="46" cy="70" r="10" fill="#0576FE" opacity=".85"/>
-            <circle cx="180" cy="84" r="10" fill="#F59E0B" opacity=".95"/>
-            <text x="46" y="30" text-anchor="middle" font-family="Funnel Sans" font-size="12" font-weight="700" fill="#0576FE">front: t, d</text>
-            <text x="186" y="30" text-anchor="middle" font-family="Funnel Sans" font-size="12" font-weight="700" fill="#B26A00">back: k, g</text>
-            <text x="112" y="166" text-anchor="middle" font-family="Funnel Sans" font-size="10.5" fill="#6B6885">tongue</text>
-          </svg>
-          <figcaption>Simplified diagram, not to scale.</figcaption>
-        </div>
-        <div class="legend">
-          <div><span class="dot" style="background:var(--beak)"></span><p style="margin:0"><strong>Back (velar) sounds, k and g:</strong> the back of the tongue lifts to touch the soft part of the roof of the mouth.</p></div>
-          <div><span class="dot" style="background:var(--sky)"></span><p style="margin:0"><strong>Front (alveolar) sounds, t and d:</strong> the tip of the tongue taps just behind the top teeth.</p></div>
-          <p style="font-size:15px;margin:6px 0 0">In fronting, the tongue does the “front” movement even when the word calls for a “back” one.</p>
-        </div>
-      </figure>
+      <div class="placecomp">
+        <div class="pc back"><span class="pc-k">Back sounds</span><div class="pc-s"><span class="s">k</span> <span class="s">g</span></div><p>Made with the <strong>back of the tongue</strong> against the soft palate, toward the back of the mouth.</p></div>
+        <div class="pc-arrow" aria-hidden="true">→</div>
+        <div class="pc front"><span class="pc-k">Front sounds</span><div class="pc-s"><span class="s">t</span> <span class="s">d</span></div><p>Made with the <strong>tip of the tongue</strong> on the ridge just behind the top teeth.</p></div>
+      </div>
+      <p class="tryit"><strong>Try it:</strong> say “tea” and then “key” slowly. You’ll feel the tongue tip touch behind your teeth for “tea,” and the back of your tongue touch for “key.” In fronting, a child uses the front placement even when the word needs the back one.</p>
 
       <h3 id="development">Is fronting typical? When does it usually go away?</h3>
       <p>Yes, fronting is expected in young children. Large normative studies show that most English-speaking children produce <span class="ipa">k</span> and <span class="ipa">g</span> accurately by around age 3 to 4. A 2020 review of 15 U.S. studies found that 90% of children had acquired <span class="ipa">k</span> and <span class="ipa">g</span> by 3;0–3;11 (years;months) <span class="cite">(<a href="#ref-crowe2020">Crowe &amp; McLeod, 2020</a>)</span>. Studies tracking the fronting <em>pattern</em> itself generally report that it is no longer typical by roughly 3½ to 4 years <span class="cite">(<a href="#ref-dodd2003">Dodd et al., 2003</a>)</span>. <span class="flag" title="Clinical reviewer: confirm exact age ranges against the full text of Crowe & McLeod (2020) and Dodd et al. (2003); note Dodd et al. is a British English sample. Consider adding a U.S. source on process suppression.">Verify age norms</span></p>
