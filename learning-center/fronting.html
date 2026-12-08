@@ -204,10 +204,16 @@ article ul.list li::before{content:"";position:absolute;left:4px;top:.62em;width
 .pc.back{background:#FFF9EF;border-color:#F7E3BF}
 .pc.front{background:var(--tint-2);border-color:#D3E5FF}
 .pc-k{font:600 12px 'Funnel Sans';letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.pc-s{font:800 30px 'Funnel Display';margin:4px 0 6px;letter-spacing:.06em}
-.pc.back .s{color:var(--beak)}.pc.front .s{color:var(--sky)}
+.pc-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0 12px}
+.snd{background:#fff;border-radius:12px;padding:10px 8px;text-align:center;border:1px solid rgba(0,0,0,.05)}
+.snd b{display:block;font:800 32px/1.1 'Funnel Display'}
+.snd small{font-size:13px;color:var(--muted)}
+.pc.back .snd b{color:var(--beak)}.pc.front .snd b{color:var(--sky)}
 .pc p{font-size:15px;margin:0}
-.pc-arrow{align-self:center;font-size:24px;color:var(--muted)}
+.pc-map{align-self:center;display:flex;flex-direction:column;gap:10px;font-size:13.5px;color:var(--muted);text-align:center;white-space:nowrap}
+.pc-map span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.pc-map b{font:800 16px 'Funnel Display'}.pc-map .o{color:var(--beak)}.pc-map .b{color:var(--sky)}
+@media (max-width:640px){.placecomp{grid-template-columns:1fr}.pc-map{flex-direction:row;justify-content:center;flex-wrap:wrap}}
 .tryit{font-size:15.5px;background:var(--tint);border-radius:14px;padding:14px 18px}
 @media (max-width:640px){.placecomp{grid-template-columns:1fr}.pc-arrow{transform:rotate(90deg);justify-self:center}}
 /* Timeline */
@@ -531,9 +537,17 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
       <p style="font-size:15px;color:var(--muted)">Fronting can also happen in the middle or at the end of words: “bucket” → “butet,” “duck” → “dut,” “bag” → “bad.” Some children front only at the beginning of words.</p>
 
       <div class="placecomp">
-        <div class="pc back"><span class="pc-k">Back sounds</span><div class="pc-s"><span class="s">k</span> <span class="s">g</span></div><p>Made with the <strong>back of the tongue</strong> against the soft palate, toward the back of the mouth.</p></div>
-        <div class="pc-arrow" aria-hidden="true">→</div>
-        <div class="pc front"><span class="pc-k">Front sounds</span><div class="pc-s"><span class="s">t</span> <span class="s">d</span></div><p>Made with the <strong>tip of the tongue</strong> on the ridge just behind the top teeth.</p></div>
+        <div class="pc back">
+          <span class="pc-k">Two back sounds</span>
+          <div class="pc-pair"><div class="snd"><b>k</b><small>as in <em>key</em></small></div><div class="snd"><b>g</b><small>as in <em>go</em></small></div></div>
+          <p>Both are made with the <strong>back of the tongue</strong> lifting to touch the soft palate.</p>
+        </div>
+        <div class="pc-map" aria-label="In fronting, k becomes t and g becomes d"><span><b class="o">k</b> becomes <b class="b">t</b></span><span><b class="o">g</b> becomes <b class="b">d</b></span></div>
+        <div class="pc front">
+          <span class="pc-k">Two front sounds</span>
+          <div class="pc-pair"><div class="snd"><b>t</b><small>as in <em>tea</em></small></div><div class="snd"><b>d</b><small>as in <em>doe</em></small></div></div>
+          <p>Both are made with the <strong>tip of the tongue</strong> touching the ridge just behind the top teeth.</p>
+        </div>
       </div>
       <p class="tryit"><strong>Try it:</strong> say “tea” and then “key” slowly. You’ll feel the tongue tip touch behind your teeth for “tea,” and the back of your tongue touch for “key.” In fronting, a child uses the front placement even when the word needs the back one.</p>
 
