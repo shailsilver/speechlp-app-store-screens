@@ -277,6 +277,21 @@ body.clean .shot-needed b{color:var(--muted)}
 .tag-free{display:inline-block;background:#E6F6F4;color:#0E7C70;font-weight:700;font-size:12px;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:3px}
 @media (max-width:560px){.tl-band{white-space:normal;font-size:11.5px;line-height:1.15;padding:0 8px}.feature{grid-template-columns:minmax(0,1fr);gap:14px}.feature>.media{order:2}}
 
+.report{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.report figure{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:var(--shadow)}
+.report img{border-radius:8px;width:100%;height:auto}
+.report figcaption{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.35}
+.media-pair{display:flex;gap:10px;align-items:flex-start}
+.media-pair .phone{width:120px;border-radius:20px;padding:4px}
+.media-pair .phone img{border-radius:16px}
+.wordprev{width:150px;border-radius:16px;overflow:hidden;box-shadow:0 10px 26px rgba(27,24,56,.18);border:1px solid var(--line)}
+.wordprev img{width:100%;height:auto}
+.st-shot{background:#fff;border-radius:16px;padding:10px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.st-shot img{width:100%;height:auto;border-radius:8px}
+.st-cap{font-size:12.5px;color:#A7A3CC;margin-top:8px}
+.st-logo{background:#fff;border-radius:12px;padding:6px 10px;display:inline-block;margin-bottom:10px}
+.st-logo img{height:26px;width:auto}
+@media (max-width:560px){.report{grid-template-columns:1fr}}
 /* Clinician corner */
 .clinician{background:linear-gradient(180deg,#1E1A4D 0%,#26206A 100%);color:#D9D6F5;border-radius:28px;padding:44px 44px 36px;margin:8px -20px 0;border:0!important}
 .clinician h2,.clinician h3,.clinician h4,.clinician strong{color:#fff}
@@ -310,7 +325,7 @@ td b.t{color:#FFC86B}
 .distinction h4{font-size:15.5px;margin-bottom:8px}
 .distinction ul{padding-left:18px}
 .distinction li{margin-bottom:5px}
-.clin-dash{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.clin-dash{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;margin:16px 0;align-items:start}.clin-dash .shot-needed.wide{aspect-ratio:auto;min-height:220px;margin-top:46px}
 .clinician .shot-needed.wide{background:rgba(255,209,102,.07);border-color:rgba(255,209,102,.45);color:#F3DFA5}
 .clinician .shot-needed.wide b{color:#FFE7A8}
 body.clean .clinician .shot-needed.wide{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.18);color:#A7A3CC}
@@ -427,7 +442,7 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
 
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="index.html" aria-label="SpeechLP home"><span class="logo-mark">S</span>SpeechLP</a>
+    <a class="logo" href="index.html" aria-label="SpeechLP home"><img src="assets/speechlp-logo.png" alt="SpeechLP" width="110" height="42" style="height:42px;width:auto"></a>
     <nav class="nav" aria-label="Primary">
       <a href="#">For Families</a>
       <a href="#">For SLPs</a>
@@ -451,7 +466,7 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
           <div class="person"><span class="avatar">AN</span><span><b>[Author name], M.S., CCC-SLP</b>Written by</span></div>
           <div class="person"><span class="avatar">RN</span><span><b>[Reviewer name], Ph.D., CCC-SLP</b>Clinically reviewed by</span></div>
           <span class="reviewed">✓ Last reviewed December 8, 2026</span>
-          <span class="flag" title="Author and reviewer are placeholders. Assign a credentialed SLP author and an independent SLP reviewer; update date at sign-off.">Assign SLP author/reviewer</span>
+          <span class="flag" title="Author and reviewer are placeholders. Options: Alissa Fox, M.S., CCC-SLP or Mari Gottlieb, M.A., CCC-SLP as author, plus an independent external SLP reviewer (stronger E-E-A-T, and it avoids a cofounder reviewing their own product claims). Update the date at sign-off.">Assign SLP author/reviewer</span>
         </div>
       </div>
       <aside class="hero-card" aria-label="Fronting example">
@@ -501,7 +516,7 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
     <section id="what">
       <span class="sec-num">01 · The basics</span>
       <h2>What is fronting in speech therapy?</h2>
-      <p>Learning to talk is a lot like learning any complex skill: children simplify at first. Speech-language pathologists call these predictable simplifications <strong>phonological processes</strong> (or phonological patterns). Nearly all children use them, and most fade naturally as speech matures <span class="cite">(<a href="#ref-asha-ssd">ASHA, n.d.</a>; <a href="#ref-bowen">Bowen, 2023</a>)</span>.</p>
+      <p>Learning to talk is a lot like learning any complex skill: children simplify at first. Speech-language pathologists call these predictable simplifications <strong>phonological processes</strong> (or phonological patterns). Nearly all children use them, and most fade naturally as speech matures <span class="cite">(<a href="#ref-asha-ssd">ASHA, n.d.-a</a>; <a href="#ref-mcleod2017">McLeod &amp; Baker, 2017</a>)</span>.</p>
       <p><strong>Fronting</strong> is one of these patterns. The most common type, <strong>velar fronting</strong>, happens when a child replaces sounds made with the <em>back</em> of the tongue (<span class="ipa">k</span>, <span class="ipa">g</span>, and sometimes the “ng” sound) with sounds made at the <em>front</em> of the mouth (<span class="ipa">t</span>, <span class="ipa">d</span>, and “n”).</p>
 
       <div class="examples" role="list">
@@ -620,49 +635,63 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
       <h2>How SpeechLP can support home practice</h2>
       <div class="product-intro">
         <span style="font-size:22px">💡</span>
-        <p style="margin:0"><strong>SpeechLP is a speech sound practice app, not a diagnostic tool or a replacement for therapy.</strong> It works best as a fun way to practice sounds and words your child’s SLP has recommended, or to explore sounds together while you wait for an evaluation.</p>
+        <p style="margin:0"><strong>SpeechLP is a speech sound practice app, not a diagnostic tool or a replacement for therapy.</strong> It works best as a fun way to practice sounds and words your child’s SLP has recommended, or to explore sounds together while you wait for an evaluation. Designed for ages 2–9, on iPhone, iPad and the web.</p>
+      </div>
+
+      <div class="feature">
+        <div class="media"><div class="phone"><img src="assets/practice-card.webp" alt="SpeechLP screener card showing a pictured word, the word mother, and the prompt Say the word on the screen, 2 of 16" width="390" height="845"></div></div>
+        <div>
+          <div class="num">Step 1</div>
+          <h3>A short, age-based screener spots tricky sounds</h3>
+          <p>Built into the first levels, a screener of about 15 pictured words for your child’s age (3–9) samples sounds at the beginning, middle and end of words. Its word list follows the same consonant-acquisition research cited above <span class="cite">(<a href="#ref-crowe2020">Crowe &amp; McLeod, 2020</a>)</span>.</p>
+          <p>Afterward, parents receive an emailed report with results for each word and position, practice tips, and <strong>observations for SLPs, which can include patterns like fronting</strong>. You can share it with your child’s SLP or pediatrician.</p>
+          <div class="report">
+            <figure><img src="assets/report-slp-observations.webp" alt="Excerpt of a SpeechLP screener report: Observations for SLPs lists fronting, target velar, heard alveolar (2), followed by practice tips and a note that SpeechLP can make errors and is not a substitute for professional speech-language therapy or a clinical evaluation" width="680" height="443"><figcaption>Sample age-3 report (identifiers removed): a fronting pattern flagged for an SLP to review.</figcaption></figure>
+            <figure><img src="assets/report-word-results.webp" alt="Excerpt of a SpeechLP screener report: word results by front, middle and final sound position with attempts and results such as Nice progress or Keep practicing" width="600" height="566"><figcaption>Word-by-word results by sound position.</figcaption></figure>
+          </div>
+          <p style="font-size:14px;color:var(--muted);margin-top:12px">The screener is <strong>not a diagnostic assessment</strong>. It can help you start a conversation with an SLP about whether a full evaluation is warranted.</p>
+        </div>
       </div>
 
       <div class="feature">
         <div class="media">
-          <div class="shots">
-            <div class="phone crop" style="width:150px"><img src="assets/choose-sounds-crop.webp" alt="SpeechLP game header with a Choose sounds link" width="585" height="210"></div>
-          </div>
-          <div class="shot-needed" style="margin-top:10px;height:150px;aspect-ratio:auto"><span>📷</span><b>Screenshot needed</b>Sound / phonological process picker</div>
+          <div class="phone crop" style="width:150px;margin-bottom:10px"><img src="assets/choose-sounds-crop.webp" alt="SpeechLP game header with a Choose sounds link" width="585" height="210"></div>
+          <div class="wordprev"><img src="assets/words-in-this-game.webp" alt="Words in this game panel showing the target sound s and words sandwich, square, star, sad and soda, each with a speaker button" width="560" height="498"></div>
         </div>
-        <div>
-          <div class="num">Step 1</div>
-          <h3>Choose a phonological process or target sound</h3>
-          <p>Tap <strong>Choose sounds</strong> in any game to select the sound or pattern to practice, such as <span class="ipa">k</span> and <span class="ipa">g</span> for fronting. If your child sees an SLP, use the targets they’ve recommended.</p>
-          <span class="flag" title="Product: confirm the picker lets users select by phonological process (e.g., 'Fronting') as well as by sound, and supply a real screenshot of the picker screen.">Confirm process selection + add screenshot</span>
-        </div>
-      </div>
-
-      <div class="feature">
-        <div class="media"><div class="shot-needed"><span>📷</span><b>Screenshot needed</b>Word position &amp; practice settings</div></div>
         <div>
           <div class="num">Step 2</div>
-          <h3>Pick word positions and other practice settings</h3>
-          <p>Focus on the sound at the <strong>beginning</strong>, <strong>middle</strong> or <strong>end</strong> of words, so practice matches where your child is in therapy.</p>
-          <span class="flag" title="Product: list the exact parameters available today (word position? syllable count? word vs. sentence level?). Do not publish parameters that don't exist yet.">Confirm available parameters + add screenshot</span>
+          <h3>Choose target sounds, such as k and g</h3>
+          <p>A caregiver, or your child’s SLP, picks the sounds to practice with <strong>Choose sounds</strong>. For a child working on fronting, that’s often <span class="ipa">k</span> and <span class="ipa">g</span>, but follow your SLP’s recommendation if your child is in therapy.</p>
+          <p>Before each game, a <strong>“Words in this game”</strong> panel previews every practice word with the target sound highlighted and a speaker button to hear it.</p>
+          <span class="flag" title="Product: the ESSA packet describes choosing target SOUNDS. Can families (or SLPs) also select by phonological PROCESS, e.g. 'Fronting'? If not, keep this step sound-based only.">Process-level selection?</span>
         </div>
       </div>
 
       <div class="feature">
-        <div class="media"><div class="phone"><img src="assets/slp-video.webp" alt="SpeechLP lesson screen showing a video of a licensed SLP, Mari Gottlieb, M.A. CCC-SLP, with the penguin mascot" width="390" height="844"></div></div>
+        <div class="media"><div class="shot-needed"><span>📷</span><b>Screenshot needed</b>Word-position / blends settings</div></div>
         <div>
           <div class="num">Step 3</div>
-          <h3>Watch short, SLP-created sound videos</h3>
-          <p>Each sound starts with a short video lesson from a licensed SLP that shows how the sound is made, giving your child a clear model to watch and imitate.</p>
-          <span class="flag" title="Product/clinical: confirm all sound videos are created by ASHA-certified SLPs and that a k/g video exists.">Confirm k/g video exists</span>
+          <h3>Practice at the right word position</h3>
+          <p>SpeechLP’s library of <strong>1,500+ words</strong> is organized by sound and word position, so practice can focus on <span class="ipa">k</span> at the <strong>beginning</strong>, <strong>middle</strong> or <strong>end</strong> of words. SLPs using SpeechTherapist.app can assign specific <strong>sounds, word positions and blends</strong>.</p>
+          <span class="flag" title="Product: the ESSA packet confirms SLPs can assign word positions and blends. Can families select word position themselves in the app? Supply a screenshot of whichever settings screen exists.">Family-side position setting?</span>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="media"><div class="phone"><img src="assets/slp-video.webp" alt="SpeechLP lesson screen showing a video of Mari Gottlieb, M.A., CCC-SLP, with the penguin mascot" width="390" height="844"></div></div>
+        <div>
+          <div class="num">Step 4</div>
+          <h3>Watch short sound videos from certified SLPs</h3>
+          <p>Short video lessons from SpeechLP’s cofounding SLPs, <strong>Mari Gottlieb, M.A., CCC-SLP</strong>, and <strong>Alissa Fox, M.S., CCC-SLP</strong>, show how each sound is made, and your child practices saying it. Lessons can be reopened anytime from Settings.</p>
+          <span class="flag" title="Product: confirm k and g video lessons exist.">Confirm k/g lessons</span>
         </div>
       </div>
 
       <div class="feature wide-media">
         <div>
-          <div class="num">Step 4</div>
-          <h3>Practice through interactive speech sound games</h3>
-          <p>Children say their practice words aloud to play: feed the bear, help the baby, fly the plane. Every game uses the sounds you selected.</p>
+          <div class="num">Step 5</div>
+          <h3>Practice through speech sound games</h3>
+          <p>Every game is played by <strong>saying words aloud</strong>: feed the bear, help the baby, fly the plane. Each card plays a spoken model of the word first, which your child can replay as often as they like. Speech recognition then gives feedback on each word.</p>
           <div class="games-strip" aria-label="SpeechLP game screenshots">
             <figure><div class="phone"><img src="assets/game-beary-hungry.webp" alt="Beary Hungry game: Feed the bear, say it right" width="390" height="844"></div><figcaption>Beary Hungry</figcaption></figure>
             <figure><div class="phone"><img src="assets/game-baby-talk.webp" alt="Baby Talk game: Say it right, make it pass" width="390" height="844"></div><figcaption>Baby Talk</figcaption></figure>
@@ -670,26 +699,28 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
             <figure><div class="phone"><img src="assets/game-pilot-penguin.webp" alt="Pilot Penguin game: Play with your chosen sounds" width="390" height="844"></div><figcaption>Pilot Penguin</figcaption></figure>
             <figure><div class="phone"><img src="assets/game-sentence.webp" alt="Sentence game: Say a sentence with the chosen word" width="390" height="844"></div><figcaption>Sentence</figcaption></figure>
           </div>
+          <p style="font-size:14px;color:var(--muted);margin-top:10px">🔒 SpeechLP never receives or stores your child’s audio. Speech recognition runs on the device where supported.</p>
+          <span class="flag" title="Product/legal: the ESSA packet notes Apple's speech recognition is used as a backup and may process audio on Apple's servers. Have legal approve this parent-facing wording, or add that caveat.">Legal review of privacy wording</span>
         </div>
       </div>
 
       <div class="feature">
-        <div class="media"><div class="phone"><img src="assets/level-path.webp" alt="SpeechLP level map showing numbered levels along a path" width="390" height="844"></div></div>
+        <div class="media"><div class="phone"><img src="assets/level-path-new.webp" alt="SpeechLP learning path map with numbered levels and character rewards" width="390" height="848"></div></div>
         <div>
-          <div class="num">Step 5</div>
+          <div class="num">Step 6</div>
           <h3>Three free levels every day <span class="tag-free">Free</span></h3>
-          <p>Families can play <strong>three free levels each day</strong> and <strong>replay earlier levels</strong> anytime. Short daily sessions are ideal for keeping practice light and consistent.</p>
-          <span class="flag" title="Product: confirm 3 free levels/day and unlimited replay of completed levels are current, and how 'day' resets. Pricing/limits change: re-verify at each review.">Verify free-tier details</span>
+          <p>Children move along a guided learning path with numbered levels and rewards. Families can play <strong>three free levels each day</strong> and <strong>replay earlier levels</strong> anytime. Short daily sessions keep practice light and consistent.</p>
+          <span class="flag" title="Product: the free-tier limits are not in the ESSA packet. Confirm 3 free levels/day, unlimited replay, and when the daily count resets.">Verify free-tier details</span>
         </div>
       </div>
 
       <div class="feature">
         <div class="media"><div class="shot-needed"><span>📷</span><b>Screenshot needed</b>Family view of SLP-assigned practice</div></div>
         <div>
-          <div class="num">Step 6</div>
+          <div class="num">Step 7</div>
           <h3>Complete SLP-assigned practice at no cost <span class="tag-free">Free for families</span></h3>
-          <p>If your child’s SLP uses <strong>SpeechTherapist.app</strong>, they can assign individualized home practice that appears in SpeechLP. Families complete assigned practice at no cost.</p>
-          <span class="flag" title="Product: confirm assigned practice is entirely free for families (no hidden limits) and supply a real screenshot of how assigned practice appears on the family side.">Confirm + add screenshot</span>
+          <p>If your child’s SLP uses <strong>SpeechTherapist.app</strong>, they can connect with your family account using a code and assign practice that appears in SpeechLP. Families complete assigned practice at no cost.</p>
+          <span class="flag" title="Product: the connection-code flow is confirmed in the ESSA packet; 'no cost to families' is not. Confirm, and supply a family-side screenshot.">Confirm no-cost + add screenshot</span>
         </div>
       </div>
     </section>
@@ -761,7 +792,7 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
       <div class="clin-grid">
         <div class="clin-card">
           <h4>Dose &amp; structure</h4>
-          <p>Evidence on optimal intensity is still developing. Reviews suggest that higher session frequency and more production trials per session may be associated with better outcomes, though findings are mixed <span class="cite">(<a href="#ref-kaipa2016">Kaipa &amp; Peterson, 2016</a>; <a href="#ref-allen2013">Allen, 2013</a>)</span>. Track dose (trials per session × sessions) to support data-based decisions.</p>
+          <p>Evidence on optimal intensity is still developing. Reviews suggest that higher session frequency and more production trials per session may be associated with better outcomes, though findings are mixed <span class="cite">(<a href="#ref-kaipa2016">Kaipa &amp; Peterson, 2016</a>; <a href="#ref-allen2013">Allen, 2013</a>)</span>. ASHA’s National Outcomes Measurement System data also associate SLP-directed home programs, combined with adequate session frequency, with greater functional gains in intelligibility for children with severe speech sound disorders <span class="cite">(<a href="#ref-asha-noms">ASHA, 2024</a>; <a href="#ref-williams2012">Williams, 2012</a>)</span>. Track dose (trials per session × sessions) to support data-based decisions.</p>
         </div>
         <div class="clin-card">
           <h4>Generalization &amp; carryover</h4>
@@ -770,13 +801,17 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
       </div>
 
       <h3>How SpeechLP can supplement individualized intervention</h3>
-      <p>With <strong>SpeechTherapist.app</strong>, clinicians can assign individualized home practice that families complete in SpeechLP, then review practice data between sessions.</p>
-      <div class="metrics"><span>Practice frequency</span><span>Repetitions</span><span>Attempts</span><span>Automated accuracy estimates</span></div>
+      <p>With <strong>SpeechTherapist.app</strong>, the companion web app for SLPs, clinicians invite a caregiver with a connection code, <strong>assign target sounds, word positions and blends</strong>, and review home practice between sessions.</p>
+      <div class="metrics"><span>Home sessions</span><span>Words practiced</span><span>Correct productions per target sound</span><span>Attempts per word</span><span>Item-level log</span></div>
+      <p style="font-size:14.5px;margin-top:10px">Every scored item is logged with the word attempted, the sounds recognized, whether it was accepted, and a timestamp, so home practice is measured rather than assumed. A child may try a word more than once while its card is on screen; the card counts as correct if any attempt is accepted. Keep this in mind when reading accuracy figures.</p>
       <div class="clin-dash">
-        <div class="shot-needed wide"><span>📷</span><b>Screenshot needed: SpeechTherapist.app</b>Assigning practice: selecting sounds, positions &amp; words for a client</div>
-        <div class="shot-needed wide"><span>📷</span><b>Screenshot needed: SpeechTherapist.app</b>Client progress view: frequency, repetitions, attempts, accuracy</div>
+        <div>
+          <div class="st-logo"><img src="assets/speechtherapist-logo.png" alt="SpeechTherapist.app" width="900" height="218"></div>
+          <div class="st-shot"><img src="assets/speechtherapist-progress.webp" alt="SpeechTherapist.app client performance view for a demo client: 5 home sessions, 120 words practiced, sound mastery /k/ 16 of 20 correct 80 percent and /s/ 13 of 18 correct 72 percent" width="900" height="479"></div>
+          <p class="st-cap">SpeechTherapist.app progress view (demo account): home sessions, words practiced, and correct productions per target sound.</p>
+        </div>
+        <div class="shot-needed wide"><span>📷</span><b>Screenshot needed: SpeechTherapist.app</b>Assignment form: selecting sounds, word positions &amp; blends for a client</div>
       </div>
-      <p class="flag-note">Product: supply real SpeechTherapist.app screenshots (de-identified demo client). Confirm the exact metrics shown and their labels; describe only features that exist today.</p>
 
       <div class="distinction">
         <div>
@@ -784,8 +819,8 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
           <ul>
             <li>Engaging, repeated word-level production practice for selected sounds</li>
             <li>SLP-created models of target sounds</li>
-            <li>Data on home practice frequency, repetitions and attempts</li>
-            <li>Automated accuracy <em>estimates</em> to help flag trends</li>
+            <li>Data on home sessions, words practiced and attempts</li>
+            <li>Automated accuracy <em>estimates</em> (correct productions per sound) to help flag trends</li>
           </ul>
         </div>
         <div>
@@ -797,7 +832,7 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
           </ul>
         </div>
       </div>
-      <p style="font-size:14.5px">We recommend confirming automated accuracy estimates with your own probes before using them for progress reporting or clinical decisions. <span class="flag" title="Product: add a link to documentation on how SpeechLP's accuracy estimate is computed and any internal validation data. If none exists, say so.">Link accuracy methodology</span></p>
+      <p style="font-size:14.5px"><strong>SpeechLP’s speech recognition has not yet been validated against SLP ratings.</strong> A validation study comparing app scores with blinded ratings from several SLPs is planned. Until then, treat in-app accuracy as an indicator of practice, and confirm progress with your own probes of untrained words before using it for reporting or clinical decisions.</p>
     </section>
 
     <!-- Evidence transparency -->
@@ -815,9 +850,9 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
         <div class="ev-limited">
           <h4>Evidence specific to SpeechLP</h4>
           <ul>
-            <li>SpeechLP is a practice tool built on these general principles (models, repeated practice, home carryover).</li>
-            <li>SpeechLP itself has not been evaluated in a peer-reviewed outcome study. <span class="flag" title="Product: confirm. If any studies, pilots or validation data exist, cite them here; if not, keep this statement.">Confirm</span></li>
-            <li>The research above should not be read as evidence that the app alone improves speech outcomes.</li>
+            <li>SpeechLP’s design maps each feature to published research in an <strong>ESSA Tier 4 (“Demonstrates a Rationale”)</strong> logic model. Independent review is pending.</li>
+            <li>One company-authored <strong>descriptive retrospective study</strong> of routine practice records has been published as a preprint <span class="cite">(<a href="#ref-silver2026">Silver et al., 2026</a>)</span>. It had no comparison group and used unvalidated app scoring, so it <strong>does not show that the app is effective</strong>.</li>
+            <li>The research cited on this page should not be read as evidence that the app alone improves speech outcomes.</li>
           </ul>
         </div>
       </div>
@@ -906,23 +941,26 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
     <!-- ===================== REFERENCES ===================== -->
     <section id="references">
       <h2>References</h2>
-      <p class="flag-note">References were compiled from the drafting team’s knowledge and could not be checked online while this mockup was being built. Before publishing, a reviewer must open each DOI, confirm authors, year, title and page numbers, and confirm each claim matches the source.</p>
+      <p class="flag-note">Ten references match the SpeechLP ESSA Evidence Packet (Allen; ASHA Practice Portal; ASHA NOMS; Crowe &amp; McLeod; Kaipa &amp; Peterson, whose DOI is now corrected; McKechnie et al.; McLeod &amp; Baker; Sugden et al. 2016; Williams; Silver et al.). The rest (Baker &amp; McLeod; Dodd 2014; Dodd et al. 2003; Gierut; Miccio &amp; Elbert; Storkel; Williams et al. 2021; Wren et al.; ASHA public page) could not be checked online while this was built. Open each DOI and confirm the details and claims before publishing.</p>
       <ol class="refs">
         <li id="ref-allen2013">Allen, M. M. (2013). Intervention efficacy and intensity for children with speech sound disorder. <em>Journal of Speech, Language, and Hearing Research, 56</em>(3), 865–877. <a href="https://doi.org/10.1044/1092-4388(2012/11-0076)">https://doi.org/10.1044/1092-4388(2012/11-0076)</a></li>
         <li id="ref-asha-ssd">American Speech-Language-Hearing Association. (n.d.-a). <em>Speech sound disorders: Articulation and phonology</em> [Practice Portal]. <a href="https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/">https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/</a></li>
         <li id="ref-asha-public">American Speech-Language-Hearing Association. (n.d.-b). <em>Speech sound disorders</em>. <a href="https://www.asha.org/public/speech/disorders/speech-sound-disorders/">https://www.asha.org/public/speech/disorders/speech-sound-disorders/</a></li>
+        <li id="ref-asha-noms">American Speech-Language-Hearing Association. (2024). <em>Dosage and home practice matters: Improving intelligibility in children with severe speech sound disorders</em> [National Outcomes Measurement System data snapshot]. <a href="https://www.asha.org/siteassets/noms/noms-speech-sound-disorders-data-snapshot.pdf">https://www.asha.org/siteassets/noms/noms-speech-sound-disorders-data-snapshot.pdf</a></li>
         <li id="ref-baker2011">Baker, E., &amp; McLeod, S. (2011). Evidence-based practice for children with speech sound disorders: Part 1 narrative review. <em>Language, Speech, and Hearing Services in Schools, 42</em>(2), 102–139. <a href="https://doi.org/10.1044/0161-1461(2010/09-0075)">https://doi.org/10.1044/0161-1461(2010/09-0075)</a></li>
-        <li id="ref-bowen">Bowen, C. (2023). <em>Children’s speech sound disorders</em> (3rd ed.). Wiley. <span class="flag" title="Verify edition and year. Alternatively cite McLeod & Baker (2017), Children's Speech: An Evidence-Based Approach to Assessment and Intervention.">Verify edition</span></li>
-        <li id="ref-crowe2020">Crowe, K., &amp; McLeod, S. (2020). Children’s English consonant acquisition in the United States: A review. <em>American Journal of Speech-Language Pathology, 29</em>(4), 2155–2169. <a href="https://doi.org/10.1044/2020_AJSLP-19-00168">https://doi.org/10.1044/2020_AJSLP-19-00168</a></li>
+                <li id="ref-crowe2020">Crowe, K., &amp; McLeod, S. (2020). Children’s English consonant acquisition in the United States: A review. <em>American Journal of Speech-Language Pathology, 29</em>(4), 2155–2169. <a href="https://doi.org/10.1044/2020_AJSLP-19-00168">https://doi.org/10.1044/2020_AJSLP-19-00168</a></li>
         <li id="ref-dodd2014">Dodd, B. (2014). Differential diagnosis of pediatric speech sound disorder. <em>Current Developmental Disorders Reports, 1</em>(3), 189–196. <a href="https://doi.org/10.1007/s40474-014-0017-3">https://doi.org/10.1007/s40474-014-0017-3</a></li>
         <li id="ref-dodd2003">Dodd, B., Holm, A., Hua, Z., &amp; Crosbie, S. (2003). Phonological development: A normative study of British English-speaking children. <em>Clinical Linguistics &amp; Phonetics, 17</em>(8), 617–643. <a href="https://doi.org/10.1080/0269920031000111348">https://doi.org/10.1080/0269920031000111348</a></li>
         <li id="ref-gierut2001">Gierut, J. A. (2001). Complexity in phonological treatment: Clinical factors. <em>Language, Speech, and Hearing Services in Schools, 32</em>(4), 229–241. <a href="https://doi.org/10.1044/0161-1461(2001/021)">https://doi.org/10.1044/0161-1461(2001/021)</a></li>
-        <li id="ref-kaipa2016">Kaipa, R., &amp; Peterson, A. M. (2016). A systematic review of treatment intensity in speech disorders. <em>International Journal of Speech-Language Pathology, 18</em>(6), 507–520. <a href="https://doi.org/10.3109/17549507.2016.1144804">https://doi.org/10.3109/17549507.2016.1144804</a></li>
+        <li id="ref-kaipa2016">Kaipa, R., &amp; Peterson, A. M. (2016). A systematic review of treatment intensity in speech disorders. <em>International Journal of Speech-Language Pathology, 18</em>(6), 507–520. <a href="https://doi.org/10.3109/17549507.2015.1126640">https://doi.org/10.3109/17549507.2015.1126640</a></li>
         <li id="ref-mckechnie2018">McKechnie, J., Ahmed, B., Gutierrez-Osuna, R., Monroe, P., McCabe, P., &amp; Ballard, K. J. (2018). Automated speech analysis tools for children’s speech production: A systematic literature review. <em>International Journal of Speech-Language Pathology, 20</em>(6), 583–598. <a href="https://doi.org/10.1080/17549507.2018.1477991">https://doi.org/10.1080/17549507.2018.1477991</a></li>
+        <li id="ref-mcleod2017">McLeod, S., &amp; Baker, E. (2017). <em>Children’s speech: An evidence-based approach to assessment and intervention</em>. Pearson.</li>
         <li id="ref-miccio1996">Miccio, A. W., &amp; Elbert, M. (1996). Enhancing stimulability: A treatment program. <em>Journal of Communication Disorders, 29</em>(4), 335–351. <a href="https://doi.org/10.1016/0021-9924(96)00016-0">https://doi.org/10.1016/0021-9924(96)00016-0</a></li>
+        <li id="ref-silver2026">Silver, S., Fox, A., Gottlieb, M., Siu, M., &amp; Ndungu, J. (2026). <em>Children’s articulation practice in SpeechLP across two months</em> [Preprint; retrospective observational study]. SpeechLP. <a href="https://doi.org/10.5281/zenodo.23932485">https://doi.org/10.5281/zenodo.23932485</a> <span style="font-size:12.5px;color:var(--muted)">(Authors are affiliated with SpeechLP.)</span></li>
         <li id="ref-storkel2018">Storkel, H. L. (2018). The complexity approach to phonological treatment: How to select treatment targets. <em>Language, Speech, and Hearing Services in Schools, 49</em>(3), 463–481. <a href="https://doi.org/10.1044/2017_LSHSS-17-0082">https://doi.org/10.1044/2017_LSHSS-17-0082</a></li>
         <li id="ref-sugden2016">Sugden, E., Baker, E., Munro, N., &amp; Williams, A. L. (2016). Involvement of parents in intervention for childhood speech sound disorders: A review of the evidence. <em>International Journal of Language &amp; Communication Disorders, 51</em>(6), 597–625. <a href="https://doi.org/10.1111/1460-6984.12247">https://doi.org/10.1111/1460-6984.12247</a></li>
         <li id="ref-williams2021">Williams, A. L., McLeod, S., &amp; McCauley, R. J. (Eds.). (2021). <em>Interventions for speech sound disorders in children</em> (2nd ed.). Paul H. Brookes.</li>
+        <li id="ref-williams2012">Williams, A. L. (2012). Intensity in phonological intervention: Is there a prescribed amount? <em>International Journal of Speech-Language Pathology, 14</em>(5), 456–461. <a href="https://doi.org/10.3109/17549507.2012.688866">https://doi.org/10.3109/17549507.2012.688866</a></li>
         <li id="ref-wren2018">Wren, Y., Harding, S., Goldbart, J., &amp; Roulstone, S. (2018). A systematic review and classification of interventions for speech-sound disorder in preschool children. <em>International Journal of Language &amp; Communication Disorders, 53</em>(3), 446–467. <a href="https://doi.org/10.1111/1460-6984.12371">https://doi.org/10.1111/1460-6984.12371</a></li>
       </ol>
     </section>
@@ -932,7 +970,7 @@ footer .disclaimer{border-top:1px solid #2B2850;margin-top:30px;padding-top:20px
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><div class="logo"><span class="logo-mark">S</span>SpeechLP</div><p>Speech sound practice for kids, created with licensed speech-language pathologists.</p></div>
+      <div><div class="logo"><span style="background:#fff;border-radius:12px;padding:4px 8px;display:inline-block"><img src="assets/speechlp-logo.png" alt="SpeechLP" style="height:34px;width:auto"></span></div><p>Speech sound practice for kids, created with licensed speech-language pathologists.</p></div>
       <div><h5>Learning Center</h5><a href="index.html#processes">Phonological processes</a><a href="index.html#sounds">Speech sounds</a><a href="index.html#parents">For parents</a><a href="index.html#slps">For SLPs</a></div>
       <div><h5>Products</h5><a href="#">SpeechLP for families</a><a href="#">SpeechTherapist.app</a><a href="#">Pricing</a></div>
       <div><h5>Company</h5><a href="#">About</a><a href="#">Editorial policy</a><a href="#">Privacy</a><a href="#">Contact</a></div>
